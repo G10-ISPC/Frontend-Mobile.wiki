@@ -1,1 +1,2 @@
-Welcome to the Frontend-Mobile wiki!
+BIENVENIDOS A RICCO BURGERS MOBILE!!!
+
