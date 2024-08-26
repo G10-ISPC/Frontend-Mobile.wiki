@@ -1,5 +1,5 @@
 <div class="tab-content">
-  <div id="home" class="tab-pane fade in active">
+  <div id="menu1" class="tab-pane fade in active">
     <h3>CEREMONIAS SCRUM</h3>
 <ul class="nav nav-tabs">
   <li class="active"><a data-toggle="tab" href="#home">Sprint Planning</a></li>
