@@ -3,22 +3,13 @@
 ## Introducción
 <div class="tab-content">
   <div id="menu1" class="tab-pane fade in active">
-    <h3>CEREMONIAS SCRUM</h3>
 <ul class="nav nav-tabs">
-  <li class="active"><a data-toggle="tab" href="#home">Sprint Planning</a></li>
-  <li><a data-toggle="tab" href="#menu1">Sprint Review</a></li>
-  <li><a data-toggle="tab" href="#menu2">Sprint Retrospective</a></li>
-  <li><a data-toggle="tab" href="#menu3">Daily Stand-Up</a></li>
+  <li class="active"><a data-toggle="tab" href="#home">Ceremonias Scrum</a></li>
+  <li><a data-toggle="tab" href="#menu1">Artefactos Scrum</a></li>
+  <li><a data-toggle="tab" href="#menu2">Roles</a></li>
+  <li><a data-toggle="tab" href="#menu3">Documentación Técnica</a></li>
 </ul>
 
   </div>
   
-  <div id="menu2" class="tab-pane fade">
-    <h3>ROLES</h3>
-    <p>Aquí va el contenido de la tercera solapa.</p>
-  </div>
-  <div id="menu3" class="tab-pane fade">
-    <h3>DOCUMENTACIÓN TÉCNICA</h3>
-    <p>Aquí va el contenido de la cuarta solapa.</p>
-  </div>
-</div>
+  
