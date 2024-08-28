@@ -2,7 +2,7 @@
 [INTRODUCCIÓN](INTRODUCCIÓN)
 ----------
 ## [CEREMONIAS SCRUM](CEREMONIAS-SCRUM)
-*  (sprint-planning)
+*  [Sprint Planning](sprint planning)
 * Sprint Review
 * Sprint Retrospective
 * Daily Stand-Up
