@@ -16,3 +16,8 @@
 * Product Owner
 * Scrum Master
 * Equipo de Desarrollo
+----------
+## DOCUMENTACIÓN TÉCNICA
+* Guías de Instalación
+* Arquitectura del Sistema
+* Guías de Contribución
