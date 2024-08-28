@@ -44,6 +44,7 @@
  <p>Contenido.</p>
   <li><a data-toggle="tab" href="#menu2">Equipo de Desarrollo</a></li>
  <p>Contenido.</p>
+  </div>
 
 <div id="menu1" class="tab-pane fade">
     <h3>Contenido DOCUMENTACIÓN TÉCNICA</h3>
