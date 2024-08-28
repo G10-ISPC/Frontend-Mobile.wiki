@@ -44,7 +44,18 @@
  <p>Contenido.</p>
   <li><a data-toggle="tab" href="#menu2">Equipo de Desarrollo</a></li>
  <p>Contenido.</p>
+
+<div id="menu1" class="tab-pane fade">
+    <h3>Contenido DOCUMENTACIÓN TÉCNICA</h3>
+    <ul class="nav nav-tabs">
+  <li class="active"><a data-toggle="tab" href="#home">Guías de Instalación</a></li>
+ <p>Contenido.</p>
+  <li><a data-toggle="tab" href="#menu1">Arquitectura del Sistema</a></li>
+ <p>Contenido.</p>
+  <li><a data-toggle="tab" href="#menu2">Guías de Contribución</a></li>
+  <p>Contenido.</p>
+</ul>
+  </div>
 </ul>
   </div>
 
-  <div id="menu3" class="tab-pane fade">
