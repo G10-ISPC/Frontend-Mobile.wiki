@@ -12,16 +12,27 @@
     <h3>Contenido CEREMONIAS SCRUM</h3>
 <ul class="nav nav-tabs">
   <li class="active"><a data-toggle="tab" href="#home">Sprint Planning</a></li>
+ <p>Contenido.</p>
   <li><a data-toggle="tab" href="#menu1">Sprint Review</a></li>
+ <p>Contenido.</p>
   <li><a data-toggle="tab" href="#menu2">Sprint Retrospective</a></li>
+ <p>Contenido.</p>
   <li><a data-toggle="tab" href="#menu3">Daily Stand Up</a></li>
 </ul>
-    <p>Aquí va el contenido de la primera solapa.</p>
+    <p>Contenido.</p>
   </div>
+
   <div id="menu1" class="tab-pane fade">
     <h3>Contenido ARTEFACTO SCRUM</h3>
-    <p>Aquí va el contenido de la segunda solapa.</p>
+    <ul class="nav nav-tabs">
+  <li class="active"><a data-toggle="tab" href="#home">Product Backlog</a></li>
+ <p>Contenido.</p>
+  <li><a data-toggle="tab" href="#menu1">Sprint Backlog</a></li>
+ <p>Contenido.</p>
+  <li><a data-toggle="tab" href="#menu2">Incremento del Producto</a></li>
+ <p>Contenido.</p>
   </div>
+
   <div id="menu2" class="tab-pane fade">
     <h3>ROLES</h3>
     <p>Aquí va el contenido de la tercera solapa.</p>
