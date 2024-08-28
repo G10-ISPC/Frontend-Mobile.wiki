@@ -2,10 +2,10 @@
 
 ----------
 ## CEREMONIAS SCRUM
-*### Sprint Planning
-*### Sprint Review
-*### Sprint Retrospective
-*###  Daily Stand-Up
+* Sprint Planning
+* Sprint Review
+* Sprint Retrospective
+* Daily Stand-Up
 ----------
 ## ARTEFACTOS SCRUM
 *### Product Backlog
