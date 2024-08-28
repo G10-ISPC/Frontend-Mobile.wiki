@@ -5,7 +5,7 @@
 *  [Sprint Planning](sprint-planning)
 * [Sprint Review](Sprint-Review)
 * [Sprint Retrospective](Sprint-Retrospective)
-* [Daily Stand-Up](Daily Stand-Up)
+* [Daily Stand-Up](Daily-Stand-Up)
 ----------
 ## ARTEFACTOS SCRUM
 * Product Backlog
