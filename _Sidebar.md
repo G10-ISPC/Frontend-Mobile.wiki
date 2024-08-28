@@ -1,17 +1,1 @@
 ## INTRODUCCIÓN
-----------
-## CEREMONIAS SCRUM
-*### Sprint Planning
-*### Sprint Review
-*### Sprint Retrospective
-*###  Daily Stand-Up
-----------
-## ARTEFACTOS SCRUM
-*### Product Backlog
-*### Sprint Backlog
-*### Incremento de Producto
-----------
-## ROLES
-*### Product Owner
-*### Scrum Master
-*### Equipo de Desarrollo
