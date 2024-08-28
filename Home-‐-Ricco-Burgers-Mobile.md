@@ -18,8 +18,9 @@
   <li><a data-toggle="tab" href="#menu2">Sprint Retrospective</a></li>
  <p>Contenido.</p>
   <li><a data-toggle="tab" href="#menu3">Daily Stand Up</a></li>
+ <p>Contenido.</p>
 </ul>
-    <p>Contenido.</p>
+    
   </div>
 
   <div id="menu1" class="tab-pane fade">
@@ -30,8 +31,8 @@
   <li><a data-toggle="tab" href="#menu1">Sprint Backlog</a></li>
  <p>Contenido.</p>
   <li><a data-toggle="tab" href="#menu2">Incremento del Producto</a></li>
-     
- <p>Contenido.</p>
+  <p>Contenido.</p>
+</ul>
   </div>
 
   <div id="menu2" class="tab-pane fade">
