@@ -19,7 +19,7 @@
 
 <div class="tab-content">
   <div id="home" class="tab-pane fade in active">
-    <h3>Contenido de la Solapa 1</h3>
+    <h3>Contenido CEREMONIAS SCRUM</h3>
 <ul class="nav nav-tabs">
   <li class="active"><a data-toggle="tab" href="#home">Sprint Planning</a></li>
   <li><a data-toggle="tab" href="#menu1">Sprint Review</a></li>
@@ -29,11 +29,11 @@
     <p>Aquí va el contenido de la primera solapa.</p>
   </div>
   <div id="menu1" class="tab-pane fade">
-    <h3>Contenido de la Solapa 2</h3>
+    <h3>Contenido ARTEFACTO SCRUM</h3>
     <p>Aquí va el contenido de la segunda solapa.</p>
   </div>
   <div id="menu2" class="tab-pane fade">
-    <h3>Contenido de la Solapa 3</h3>
+    <h3>ROLES</h3>
     <p>Aquí va el contenido de la tercera solapa.</p>
   </div>
   <div id="menu3" class="tab-pane fade">
