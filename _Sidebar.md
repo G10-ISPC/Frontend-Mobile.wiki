@@ -1,7 +1,7 @@
 
 [INTRODUCCIÓN](INTRODUCCIÓN)
 ----------
-## [CEREMONIAS SCRUM](CEREMONIAS-SCRUM)
+## CEREMONIAS SCRUM
 *  [Sprint Planning](sprint-planning)
 * [Sprint Review](Sprint-Review)
 * [Sprint Retrospective](Sprint-Retrospective)
