@@ -30,7 +30,7 @@
   <li><a data-toggle="tab" href="#menu1">Sprint Backlog</a></li>
  <p>Contenido.</p>
   <li><a data-toggle="tab" href="#menu2">Incremento del Producto</a></li>
-     </ul>
+     
  <p>Contenido.</p>
   </div>
 
