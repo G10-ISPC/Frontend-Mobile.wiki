@@ -17,7 +17,7 @@
 * [Scrum Master](Scrum-Master)
 * [Equipo de Desarrollo](Equipo-de-Desarrollo)
 ----------
-## DOCUMENTACIÓN TÉCNICA
-* Guías de Instalación
-* Arquitectura del Sistema
-* Guías de Contribución
+## [DOCUMENTACIÓN TÉCNICA](DOCUMENTACIÓN-TÉCNICA)
+* [Guías de Instalación](Guías-de-Instalación)
+* [Arquitectura del Sistema](Arquitectura-del-Sistema)
+* [Guías de Contribución](Guías-de-Contribución)
