@@ -1,6 +1,6 @@
 ### RICCO BURGERS MOBILE
 
-# Sprint Planning Acta
+# Acta de Sprint 0 
 
 **Fecha:** 27 de agosto de 2024
 
