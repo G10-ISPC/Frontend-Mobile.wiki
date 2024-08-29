@@ -5,7 +5,7 @@
 * Cruz, Laura Patricia 
 * Figueroa, Félix Antonio  
 * Juarez Manescotto, Micaela Ines
-*1.  Ponce, Dalma Florencia del Valle  
+* Ponce, Dalma Florencia del Valle  
    
    
    
