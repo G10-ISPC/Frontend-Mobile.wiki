@@ -15,7 +15,7 @@ Con una interfaz de usuario interactiva y optimizada, la aplicación garantiza u
 
 <br>
 
-## Equipo de trabajo
+## 🧑‍💻 Equipo de trabajo
 
 |  Nombre y Apellido  |  Responsabilidad     |
 | -------------------  | :----------: |
