@@ -1,5 +1,5 @@
 
-[INTRODUCCIÓN](INTRODUCCIÓN)
+[Inicio](/G10-ISPC/Frontend-Mobile/wiki)
 ----------
 ## CEREMONIAS SCRUM
 *  [Sprint Planning](sprint-planning)
