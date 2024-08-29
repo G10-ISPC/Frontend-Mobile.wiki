@@ -1,3 +1,4 @@
 # Bienvenidos a  Ricco Burgers Mobile!!
-![login](https://github.com/user-attachments/assets/2573e185-0c6d-4be1-ae7a-e20c7978c616)
+![Plato con burgers](https://github.com/user-attachments/assets/4c4c1648-0f49-43c7-b795-9b0b6cc599c2)
+
 
