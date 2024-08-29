@@ -1,3 +1,3 @@
 # Bienvenidos a  Ricco Burgers Mobile!!
-![texto](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
+![login](https://github.com/user-attachments/assets/2573e185-0c6d-4be1-ae7a-e20c7978c616)
 
