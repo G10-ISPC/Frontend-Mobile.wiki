@@ -1,30 +1,22 @@
-# Página Principal
+# INICIO
 
-## Navegación por Solapas
+## CEREMONIAS SCRUM
+* [Sprint Planning](Sprint-Planning)
+* [Sprint Review](Sprint-Review)
+* [Sprint Retrospective](Sprint-Retrospective)
+* [Daily](Daily)
 
-<ul class="nav nav-tabs">
-  <li class="active"><a data-toggle="tab" href="#home">Tab 1</a></li>
-  <li><a data-toggle="tab" href="#menu1">Tab 2</a></li>
-  <li><a data-toggle="tab" href="#menu2">Tab 3</a></li>
-  <li><a data-toggle="tab" href="#menu3">Tab 4</a></li>
-</ul>
+## ARTEFACTOS SCRUM
+* [Product Backlog](Product-Backlog)
+* [Sprint Backlog](Sprint-Backlog)
+* [Incremento de Producto](Incremento-de-Producto)
 
-<div class="tab-content">
-  <div id="home" class="tab-pane fade in active">
-    <h3>Contenido de la Solapa 1</h3>
-    <p>Aquí va el contenido de la primera solapa.</p>
-  </div>
-  <div id="menu1" class="tab-pane fade">
-    <h3>Contenido de la Solapa 2</h3>
-    <p>Aquí va el contenido de la segunda solapa.</p>
-  </div>
-  <div id="menu2" class="tab-pane fade">
-    <h3>Contenido de la Solapa 3</h3>
-    <p>Aquí va el contenido de la tercera solapa.</p>
-  </div>
-  <div id="menu3" class="tab-pane fade">
-    <h3>Contenido de la Solapa 4</h3>
-    <p>Aquí va el contenido de la cuarta solapa.</p>
-  </div>
-</div>
+## ROLES
+* [Product Owner](Product-Owner)
+* [Scrum Master](Scrum-Master)
+* [Equipo de Desarrollo](Equipo-de-Desarrollo)
 
+## DOCUMENTACIÓN TÉCNICA
+* [Guías de Instalación](Guías-de-Instalación)
+* [Arquitectura del Sistema](Arquitectura-del-Sistema)
+* [Guías de Contribución](Guías-de-Contribución)
