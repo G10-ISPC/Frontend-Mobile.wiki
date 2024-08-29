@@ -1,23 +1,30 @@
-
 [Inicio](/G10-ISPC/Frontend-Mobile/wiki)
+
 ----------
+
 ## CEREMONIAS SCRUM
-*  [Sprint Planning](sprint-planning)
-* [Sprint Review](Sprint-Review)
-* [Sprint Retrospective](Sprint-Retrospective)
-* [Daily](Daily-Stand-Up)
+* [Sprint Planning](sprint-planning)
+* [Sprint Review](sprint-review)
+* [Sprint Retrospective](sprint-retrospective)
+* [Daily](daily-stand-up)
+
 ----------
+
 ## ARTEFACTOS SCRUM
-* [Product Backlog](Product-Backlog)
-* [Sprint Backlog](Sprint-Backlog)
-* [Incremento de Producto](Incremento-de-Producto)
+* [Product Backlog](product-backlog)
+* [Sprint Backlog](sprint-backlog)
+* [Incremento de Producto](incremento-de-producto)
+
 ----------
+
 ## ROLES
-* [Product Owner](Product-Owner)
-* [Scrum Master](Scrum-Master)
-* [Equipo de Desarrollo](Equipo-de-Desarrollo)
+* [Product Owner](product-owner)
+* [Scrum Master](scrum-master)
+* [Equipo de Desarrollo](equipo-de-desarrollo)
+
 ----------
+
 ## DOCUMENTACIÓN TÉCNICA
-* [Guías de Instalación](Guías-de-Instalación)
-* [Arquitectura del Sistema](Arquitectura-del-Sistema)
-* [Guías de Contribución](Guías-de-Contribución)
+* [Guías de Instalación](guías-de-instalación)
+* [Arquitectura del Sistema](arquitectura-del-sistema)
+* [Guías de Contribución](guías-de-contribución)
