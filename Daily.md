@@ -1,19 +1,97 @@
-# Temas tratados en la daily
+# Daily Stand-Up - 21 de Agosto de 2024
 
-## Proyecto anterior
+**Participantes:**
+- Aricoma
+- Arévalo
+- Cevasco
+- Cos
+- Cruz
+- Gulle
+- Figueroa
+- Juarez Manescotto
+- Ponce
 
-* Se revisó el proyecto anterior para ver el funcionamiento de Admin y del cliente.
+## Puntos Tratados:
 
-* Se habló de quitar elementos inconclusos para no mostrar cosas sin funcionalidad.
+1. **Configuración de Android Studio:**
+   - Se verificó que todas los equipos de los/las participantes esten configuradas con la API 21 en Android Studio.
 
-* Se actualizó a la ultima versión desarrollada.
+2. **Revisión del Repositorio Anterior:**
+   - Se ejecutó la aplicación para observar el funcionamiento desde las perspectivas de los dos usuarios: administrador y usuario común.
 
-## Inicio del nuevo proyecto
+3. **Actualización en GitHub:**
+   - Se actualizó developer con más funcionalidades. Se solicita realizar un `pull` una vez realizado.
 
-* Se revisó el Sprint 0.
+4. **Revisión del Sprint 0:**
+   - Se discutió sobre la creación de repositorios adicionales. Aunque no se tiene claridad total, se acordó que se necesitan dos repositorios más.
+   - Se pide a los miembros que revean esta parte y aporten ideas en la semana.
 
-* Se revisó que todos los integrantes del grupo cuenten con la misma version de Android Studio.
+-------------------------------------------------------------------------------------------------------------
 
-## Tarea de mayor prioridad
+# Daily Stand-Up - 24 de Agosto de 2024
 
-* Resolver al forma correcta de crear los repositorios del nuevo proyecto
+**Participantes:**
+- Aricoma
+- Arévalo
+- Cevasco
+- Cos
+- Cruz
+- Gulle
+- Figueroa
+- Juarez Manescotto
+- Ponce
+
+## Puntos Tratados:
+
+1. **Documentación IEEE830:**
+   - Se completó la documentación IEEE830.
+
+2. **Planilla de Historias de Usuarios:**
+   - Se comenzó a cargar la planilla de Historias de Usuarios.
+
+3. **Creación de Repositorios:**
+   - Se crearon tres repositorios.
+
+4. **Kanban para la Aplicación Móvil:**
+   - Se creó el Kanban para la Aplicación Móvil y se relacionó con los tres repositorios.
+
+5. **Carpeta Compartida:**
+   - Se creó una carpeta compartida con documentos relacionados al proyecto.
+
+6. **Coordinación de Criterios:**
+   - Se coordinarán criterios para definir cómo cargar lo que falta.
+
+--------------------------------------------------------------------------------------------------------------
+
+# Daily Stand-Up - 28 de Agosto de 2024
+
+**Participantes:**
+- Aricoma
+- Arévalo
+- Cevasco
+- Cos
+- Cruz
+- Gulle
+- Figueroa
+- Juarez Manescotto
+- Ponce
+
+## Puntos Tratados:
+
+1. **Consenso sobre Funcionalidades a Trabajar:**
+   - Se discutieron y consensuaron las funcionalidades que serán abordadas durante el próximo Sprint.
+
+2. **Actualización de la Planilla de Funcionalidades:**
+   - Se registraron las User Stories (US) y Tareas (TK) en la planilla, alineadas con las funcionalidades que se trabajarán.
+
+3. **Carga de User Stories (US) y Tareas (TK) en GitHub:**
+   - Se cargaron las User Stories (US) y las Tareas (TK) correspondientes en el repositorio de GitHub.
+
+4. **Creación de Milestones y Labels:**
+   - Se crearon los hitos (milestones) y etiquetas (labels) necesarias para la gestión del proyecto en GitHub.
+
+5. **Modificación del Documento IEEE830:**
+   - Se actualizó el documento IEEE830 para reflejar las funcionalidades solicitadas.
+
+-------------------------------------------------------------------------------------------------------------
+
