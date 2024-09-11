@@ -61,3 +61,5 @@
 - Se diseñará  el método de autenticación con Auth o JWT, fundamentando.
 Se continuará con la estructura de ramas propuesta: main, develop y release, con la opción de añadir ramas individuales por funcionalidad.
 Documentación relevante:
+
+[Documento IEEE830](https://docs.google.com/document/d/19XQrSp-y-b2a1Qh6RwGAVj8oLc8A2nLK/edit#heading=h.kd5a79k0isyo)
