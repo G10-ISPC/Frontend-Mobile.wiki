@@ -20,3 +20,14 @@
 * [Guías de Instalación](guías-de-instalación)
 * [Arquitectura del Sistema](arquitectura-del-sistema)
 * [Guías de Contribución](guías-de-contribución)
+
+## CIBERSEGURIDAD
+* [Diseño de Plan de Seguridad](plan-de-seguridad)
+* [Diseño de Autenticación](diseño-de-autenticación)
+
+## SOBRE BASE DE DATOS
+* [DER](diagrama-entidad-relación)
+* [Modelo Relacional](modelo-relacional)
+* [Script DB](script-data-base)
+
+
