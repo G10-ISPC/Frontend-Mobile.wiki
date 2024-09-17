@@ -1,1 +1,1 @@
-### [Tutores de Aplicaciones Moviles](https://acceso.ispc.edu.ar/course/view.php?id=3620)
+### [Tutores de Aplicaciones Moviles](https://acceso.ispc.edu.ar/mod/forum/discuss.php?d=72007)
