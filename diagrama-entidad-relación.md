@@ -1,1 +1,1 @@
-![der-ricco](https://drive.google.com/drive/u/0/folders/1uRt8Y3BYqasZi-J_BUpp4jzELHTWski7)
+![der-ricco](https://drive.google.com/uc?export=view&id=1wGABCDJ8f9EXAMPLEID)
