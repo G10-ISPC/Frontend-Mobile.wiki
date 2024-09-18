@@ -1,4 +1,6 @@
-![DER RICCO-2024 drawio (1)](https://github.com/user-attachments/assets/fdbb0d20-ce58-4131-8f2b-bc5dcfd0492a)
+
+![DER RICCO_APP 2024 drawio](https://github.com/user-attachments/assets/f9f26390-e29d-4af7-a87d-53a32b1ee215)
+
 Requerimientos:
 1.	Registro de usuarios: Cada usuario puede registrarse con su email y contraseña.
 2.	Login: Los usuarios pueden autenticarse mediante sus credenciales (email/contraseña).
