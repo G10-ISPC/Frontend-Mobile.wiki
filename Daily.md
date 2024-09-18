@@ -95,3 +95,54 @@
 
 -------------------------------------------------------------------------------------------------------------
 
+# Daily Stand-Up - 10 de septiembre de 2024
+
+**Participantes:**
+- Aricoma
+- Arévalo
+- Cevasco
+- Cos
+- Cruz
+- Gulle
+- Juarez Manescotto
+- Ponce
+
+## Puntos Tratados:
+
+1. **Revisión del Sprint 1:**
+   - Se organizaron las tareas.
+
+2. **Creación del Sprint Backlog SP01:**
+   - Distribución de TK y creación de plantilla de US.
+
+3. **Revisión del proyecto subido:**
+   - Se detecto errores en el proyecto inicial y se procedió a subirlo de forma correcta.
+
+-------------------------------------------------------------------------------------------------------------
+
+# Daily Stand-Up - 17 de septiembre de 2024
+
+**Participantes:**
+- Aricoma
+- Arévalo
+- Cevasco
+- Cos
+- Cruz
+- Gulle
+- Juarez Manescotto
+- Ponce
+
+## Puntos Tratados:
+
+1. **Avance del proyecto:**
+   - Se ensamblan las activities realizadas hasta el momento.
+
+2. **Documentación:**
+   - Se carga en la Wiki la Planilla de Test Cases.
+   - Se revisa documentación del Plan de Seguridad
+
+3. **Correción de errores:**
+   - Se corrigen errores a la hora de ensamblar el proyecto.
+
+-------------------------------------------------------------------------------------------------------------
+
