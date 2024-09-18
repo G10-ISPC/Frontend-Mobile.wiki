@@ -1,7 +1,7 @@
 # INICIO
 
 ## NUESTRA APLICACIÓN
-*[RiccoApp](https://www.youtube.com/watch?v=DL9KUXR6U98)
+* [RiccoApp](https://www.youtube.com/watch?v=DL9KUXR6U98)
 
 ## CEREMONIAS SCRUM
 * [Sprint Planning](sprint-planning)
