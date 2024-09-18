@@ -20,6 +20,8 @@
 * [Guías de Instalación](guías-de-instalación)
 * [Arquitectura del Sistema](arquitectura-del-sistema)
 * [Guías de Contribución](guías-de-contribución)
+* [Testing](testing)
+
 
 ## CIBERSEGURIDAD
 * [Diseño de Plan de Seguridad](plan-de-seguridad)
