@@ -1,1 +1,1 @@
-https://github.com/G10-ISPC/Backend
+[Base de Datos Django Ajustada según funcionalidades](https://github.com/G10-ISPC/Backend)
