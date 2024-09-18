@@ -1,4 +1,6 @@
-<img src="![Django](https://miro.medium.com/v2/resize:fit:640/format:webp/0*v8Ot7LRl6TSDXtBR.png)" alt="Django" width="500">
+![Descripción de la imagen](![Django](https://miro.medium.com/v2/resize:fit:640/format:webp/0*v8Ot7LRl6TSDXtBR.png))
+
+
 <img src="![MySql](https://pbs.twimg.com/media/DbJfBz8UwAEgZtB?format=png&name=360x360)" alt="Django" width="500">
 
  
