@@ -25,7 +25,7 @@
 
 ## CIBERSEGURIDAD
 * [Diseño de Plan de Seguridad](plan-de-seguridad)
-* [Diseño de Autenticación](diseño-de-autenticación)
+
 
 ## SOBRE BASE DE DATOS
 * [DER](diagrama-entidad-relación)
