@@ -1,5 +1,8 @@
 # INICIO
 
+## NUESTRA APLICACIÓN
+* https://www.youtube.com/watch?v=PWmfgiqc3sI
+
 ## CEREMONIAS SCRUM
 * [Sprint Planning](sprint-planning)
 * [Sprint Review](sprint-review)
