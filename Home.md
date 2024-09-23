@@ -2,7 +2,7 @@
 
 # 🍔 Bienvenidos Ricco Burgers App - Frontend 📱
 
-Este repositorio contiene el código fuente del frontend móvil de **Ricco Burgers App**, una innovadora aplicación diseñada para la gestión y compra de hamburguesas desde dispositivos Android.
+Este repositorio contiene el código fuente del frontend móvil de **Ricco Burgers App**, una innovadora aplicación diseñada para la visualización de hamburguesas y gestión de perfil desde dispositivos Android.
 
 - **📝 Lenguaje:** Java
 - **💻 Entorno de desarrollo:** Android Studio
