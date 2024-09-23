@@ -24,7 +24,7 @@
 * [Arquitectura del Sistema](arquitectura-del-sistema)
 * [Guías de Contribución](guías-de-contribución)
 * [Testing](testing)
-* [Figma](https://www.figma.com/design/uCmEEUZkR1uyydcwfabKlv/Ricco?node-id=0-1&node-type=canvas)
+* [Mockup](https://www.figma.com/design/uCmEEUZkR1uyydcwfabKlv/Ricco?node-id=0-1&node-type=canvas)
 
 
 ## CIBERSEGURIDAD
