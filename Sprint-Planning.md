@@ -98,22 +98,22 @@ El objetivo de este sprint es avanzar en el desarrollo de la aplicación móvil,
 
 [Documento IEEE830](https://docs.google.com/document/d/19XQrSp-y-b2a1Qh6RwGAVj8oLc8A2nLK/edit#heading=h.kd5a79k0isyo)
 
-# Aplicaciones Móviles:
+### Aplicaciones Móviles:
 
 **Funcionalidades completas:** Se trabajará en un CRUD funcional tanto para productos/servicios como para clientes/usuarios. Esto incluye diseño y desarrollo.
 **Actualización en GitHub:** 
 
-# Testeador de Software:
+### Testeador de Software:
 
 **Ejecución de Casos de Prueba (TC)** 
 
 
-##Políticas de seguridad: Se reformularán las políticas de seguridad del Sprint 1, definiendo un sistema de gestión de riesgos para la aplicación móvil.
+**Políticas de seguridad:** Se reformularán las políticas de seguridad del Sprint 1, definiendo un sistema de gestión de riesgos para la aplicación móvil.
 
 **Autenticación y Autorización:** Se implementará la autenticación utilizando Auth0 o JWT, y se gestionarán los permisos de usuario según perfiles.
 **Casos de prueba de seguridad:** Cada miembro del equipo deberá planificar y ejecutar al menos un caso de prueba enfocado en políticas de seguridad.
 
-# Automatización de Pruebas:
+### Automatización de Pruebas:
 **Selenium IDE y Appium:** Las pruebas funcionales de la aplicación.
  
 **Evidencias:** Todas las pruebas, manuales o automatizadas, deberán ser documentadas.
