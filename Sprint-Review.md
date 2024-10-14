@@ -42,7 +42,7 @@ Incluir la planificación de pruebas y la correcta gestión del proyecto.
 
 -**Logros del Sprint 1:**
 
-Se ha definido el método de autenticación con Auth o JWT, fundamentando su elección.
+Se ha definido el método de autenticación con JWT, fundamentando su elección.
 Se ha continuado con la estructura de ramas propuesta: main, develop y release.
 Se ha documentado el progreso en el repositorio de GitHub y se han entregado los avances en ciberseguridad.
 
@@ -57,7 +57,7 @@ Las etiquetas deben hacer referencia a los tipos de prueba aplicados (por ejempl
 -**Retos y Desafíos:**
 
 Se han identificado desafíos en la precisión y el acceso a la planilla de Test Cases, que inicialmente no tenía permisos de acceso.
-No se cuenta con evidencia de test cases de Delfina Aricoma y Felix Figueroa.
+No se cuenta con evidencia de test cases de Delfina Aricoma por inconvenientes de conexión y Felix Figueroa, este último dejo la cursada.
 
 -**Acciones para el siguiente Sprint:**
 
