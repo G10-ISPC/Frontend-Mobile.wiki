@@ -1,36 +1,40 @@
-Arquitectura de Construcción
 
--Descripción General
+La arquitectura del sistema para nuestra aplicación móvil está diseñada para asegurar una integración eficiente entre sus componentes y ofrecer una experiencia de usuario fluida. A continuación se detallan los elementos principales que conforman la arquitectura del sistema, junto con sus restricciones y requerimientos.
 
-Este proyecto sigue una arquitectura de microservicios para separar las diferentes funcionalidades en servicios independientes, facilitando la escalabilidad y el mantenimiento.
-Componentes Principales
+## Componentes Principales
+### 1. Frontend (Aplicación Móvil)
+El frontend de la aplicación será desarrollado en Java para dispositivos Android, garantizando una experiencia de usuario nativa y optimizada. La interfaz de usuario estará diseñada específicamente para dispositivos móviles, asegurando que sea responsiva y adaptativa a diferentes tamaños de pantalla. La aplicación requerirá una conexión activa a Internet para la mayoría de sus operaciones, aunque algunas funcionalidades limitadas, como la visualización de la lista de productos, estarán disponibles sin conexión.
 
-Frontend: Aplicación web en React.
-Backend: API RESTful en Node.js con Express.
-Base de Datos: PostgreSQL para almacenamiento de datos.
-Servicios Externos: Integración con API de pago para procesar transacciones.
-Diagrama de Arquitectura
+### 2. Backend (Servidor)
+El backend de la aplicación será desarrollado utilizando Django con Python, implementando API REST para facilitar la comunicación y sincronización de datos entre la aplicación móvil y el servidor. Este componente será responsable de gestionar la lógica de negocio y manejar las solicitudes de la aplicación. Se integrará con una API externa para la sincronización de datos, asegurando que la información esté actualizada en tiempo real.
 
-[Inserta diagrama aquí]
+3. Persistencia de Datos
+Para la persistencia de datos en el dispositivo móvil, se utilizará SQLite, permitiendo que la aplicación funcione con funcionalidades limitadas sin conexión a Internet. Esta elección mejora la experiencia del usuario al permitir el acceso a información previamente cargada sin necesidad de conexión constante.
 
--Proceso de Construcción
+### 4. Seguridad
+La seguridad de la aplicación se garantizará mediante la implementación de un sistema de autenticación seguro utilizando JWT (JSON Web Tokens). Este método permitirá gestionar el acceso de usuarios y proteger sus datos de manera eficaz.
 
-Frontend: Compilación con Webpack, empaquetado en contenedores Docker.
-Backend: Construcción del API con Node.js, empaquetado en contenedores Docker.
-Dependencias y Herramientas
+### 5. Base de Datos
+El sistema contará con una base de datos, que se utilizará para almacenar datos de usuarios y productos. La estructura de la base de datos será diseñada teniendo en cuenta los requerimientos funcionales, garantizando que se puedan realizar operaciones como el registro, la visualización y la gestión de productos.
 
-Node.js
-Webpack
-Docker
+## Requerimientos Funcionales y No Funcionales
 
--Proceso de Despliegue
+### La aplicación cumplirá con los siguientes requerimientos funcionales:
 
-Despliegue automatizado con GitHub Actions, pipelines que incluyen pruebas, construcción y despliegue en entornos de staging y producción.
-Consideraciones de Seguridad y Rendimiento
+- Permitir el registro de nuevos usuarios, incluyendo validaciones de datos.
+- Facilitar el inicio y cierre de sesión.
+- Mostrar una lista de productos disponibles.
+- Permitir a los usuarios modificar sus datos de perfil.
+- Brindar la opción de eliminar la cuenta del usuario de forma segura.
+- Integrarse con APIs externas para la sincronización de datos.
+- Administrar productos para usuarios con privilegios de administrador.
 
-Seguridad: Uso de OAuth 2.0 para autenticación.
-Rendimiento: Redis para caché de sesiones.
+### Los requerimientos no funcionales incluyen:
 
--Notas de Implementación
+- Compatibilidad con dispositivos Android 5 o superior.
+- Seguridad en la gestión de datos personales mediante JWT.
+- Optimización del rendimiento para dispositivos móviles.
 
-Ejecutar en Docker para mantener la consistencia entre entornos.
+## Diagrama de Arquitectura
+
+![image](https://github.com/user-attachments/assets/92bf23c6-e2be-4468-8a51-e05761ffc14c)
