@@ -35,6 +35,6 @@ El sistema contará con una base de datos, que se utilizará para almacenar dato
 - Seguridad en la gestión de datos personales mediante JWT.
 - Optimización del rendimiento para dispositivos móviles.
 
-## Diagrama de Arquitectura
+## Diagrama de Arquitectura básico
 
 ![image](https://github.com/user-attachments/assets/92bf23c6-e2be-4468-8a51-e05761ffc14c)
