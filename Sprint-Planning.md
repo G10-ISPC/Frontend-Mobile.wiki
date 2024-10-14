@@ -85,7 +85,7 @@ Documentación relevante:
 **Objetivo del Sprint:**
 El objetivo de este sprint es avanzar en el desarrollo de la aplicación móvil, específicamente en la implementación de un CRUD funcional, la integración de medidas de seguridad, la ejecución de pruebas de software y la actualización del repositorio de GitHub. Asimismo, se llevará a cabo la planificación y gestión del proyecto para garantizar la correcta documentación y la presentación de evidencias al cierre del sprint.
 
-##Requerimientos del Incremento del Producto:
+## Elementos del Sprint Backlog seleccionados:
 -Desarrollar aplicación móvil que interactúe con base de datos remota a través de un API REST.
 -Implementar CRUD básico para productos/servicios y clientes/usuarios, mediante peticiones HTTP.
 -Asegurar la correcta transferencia de datos entre la aplicación y la base de datos.
@@ -94,7 +94,7 @@ El objetivo de este sprint es avanzar en el desarrollo de la aplicación móvil,
 -Realizar video con funcionalidades desarrolladas.
 [Sprint backlog](https://docs.google.com/spreadsheets/d/1Hi3YG0S4XcUE30HBVn4kC_7tzQMF6wV1/edit?gid=1465647584#gid=1465647584)
 
-##Decisiones importantes:
+## Decisiones importantes:
 
 [Documento IEEE830](https://docs.google.com/document/d/19XQrSp-y-b2a1Qh6RwGAVj8oLc8A2nLK/edit#heading=h.kd5a79k0isyo)
 ##Aplicaciones Móviles:
