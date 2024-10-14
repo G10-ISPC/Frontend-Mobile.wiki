@@ -83,7 +83,7 @@ Documentación relevante:
 - Ponce
 
 **Objetivo del Sprint:**
-El objetivo de este sprint es avanzar en el desarrollo de la aplicación móvil, específicamente en la implementación de un CRUD funcional, la integración de medidas de seguridad, la ejecución de pruebas de software y la actualización del repositorio de GitHub. Asimismo, se llevará a cabo la planificación y gestión del proyecto para garantizar la correcta documentación y la presentación de evidencias al cierre del sprint.
+El objetivo de este sprint es avanzar en el desarrollo de la aplicación móvil, específicamente en la implementación de CRUD funcional, la integración de medidas de seguridad, la ejecución de pruebas de software y la actualización del repositorio de GitHub. Asimismo, se llevará a cabo la planificación y gestión del proyecto para garantizar la correcta documentación y la presentación de evidencias al cierre del sprint.
 
 ## Elementos del Sprint Backlog seleccionados:
 - Desarrollar aplicación móvil que interactúe con base de datos remota a través de un API REST.
@@ -101,22 +101,21 @@ El objetivo de este sprint es avanzar en el desarrollo de la aplicación móvil,
 
 ### Aplicaciones Móviles:
 
-**Funcionalidades completas:** Se trabajará en un CRUD funcional tanto para productos/servicios como para clientes/usuarios. Esto incluye diseño y desarrollo.
-**Actualización en GitHub:** 
+- **Funcionalidades completas:** Se trabajará en un CRUD funcional tanto para productos/servicios como para clientes/usuarios. Esto incluye diseño y desarrollo.
+- **Actualización en GitHub.** 
 
 ### Testeador de Software:
 
-**Ejecución de Casos de Prueba (TC)** 
+- **Ejecución de Casos de Prueba (TC)** 
 
+### Políticas de seguridad:Se reformularán las políticas de seguridad del Sprint 1, definiendo un sistema de gestión de riesgos para la aplicación móvil.
 
-**Políticas de seguridad:** Se reformularán las políticas de seguridad del Sprint 1, definiendo un sistema de gestión de riesgos para la aplicación móvil.
-
-**Autenticación y Autorización:** Se implementará la autenticación utilizando Auth0 o JWT, y se gestionarán los permisos de usuario según perfiles.
-**Casos de prueba de seguridad:** Cada miembro del equipo deberá planificar y ejecutar al menos un caso de prueba enfocado en políticas de seguridad.
+- **Autenticación y Autorización:** Se implementará la autenticación utilizando Auth0 o JWT, y se gestionarán los permisos de usuario según perfiles.
+- **Casos de prueba de seguridad:** Cada miembro del equipo deberá planificar y ejecutar al menos un caso de prueba enfocado en políticas de seguridad.
 
 ### Automatización de Pruebas:
-**Selenium IDE y Appium:** Las pruebas funcionales de la aplicación.
- 
-**Evidencias:** Todas las pruebas, manuales o automatizadas, deberán ser documentadas.
+
+- **Selenium IDE y Appium:** Las pruebas funcionales de la aplicación.
+- **Evidencias:** Todas las pruebas, manuales o automatizadas, deberán ser documentadas.
 
 
