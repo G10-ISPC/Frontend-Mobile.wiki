@@ -8,7 +8,7 @@ El frontend de la aplicación será desarrollado en *Java* para dispositivos *An
 ### 2. Backend (Servidor)
 El backend de la aplicación será desarrollado utilizando *Django* con *Python*, implementando API REST para facilitar la comunicación y sincronización de datos entre la aplicación móvil y el servidor. Este componente será responsable de gestionar la lógica de negocio y manejar las solicitudes de la aplicación. Se integrará con una API externa para la sincronización de datos, asegurando que la información esté actualizada en tiempo real.
 
-3. Persistencia de Datos
+## 3. Persistencia de Datos
 Para la persistencia de datos en el dispositivo móvil, se utilizará *SQLite*, permitiendo que la aplicación funcione con funcionalidades limitadas sin conexión a Internet. Esta elección mejora la experiencia del usuario al permitir el acceso a información previamente cargada sin necesidad de conexión constante.
 
 ### 4. Seguridad
