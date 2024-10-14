@@ -92,9 +92,11 @@ El objetivo de este sprint es avanzar en el desarrollo de la aplicación móvil,
 -Implementando medidas de seguridad y validación en las solicitudes y respuestas.
 -apk para pruebas.
 -Realizar video con funcionalidades desarrolladas.
+[Sprint backlog](https://docs.google.com/spreadsheets/d/1Hi3YG0S4XcUE30HBVn4kC_7tzQMF6wV1/edit?gid=1465647584#gid=1465647584)
 
 ##Decisiones importantes:
 
+[Documento IEEE830](https://docs.google.com/document/d/19XQrSp-y-b2a1Qh6RwGAVj8oLc8A2nLK/edit#heading=h.kd5a79k0isyo)
 ##Aplicaciones Móviles:
 
 **Funcionalidades completas:** Se trabajará en un CRUD funcional tanto para productos/servicios como para clientes/usuarios. Esto incluye diseño y desarrollo.
