@@ -1,1 +1,3 @@
-![MODELO RELACIONAL RICCO](https://github.com/user-attachments/assets/7e53f5c5-2ddf-45e0-9e30-d7d3c736b7b4)
+
+![image](https://github.com/user-attachments/assets/beb7971e-4787-4296-b81f-52fbf66cd461)
+
