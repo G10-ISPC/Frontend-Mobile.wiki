@@ -29,3 +29,39 @@ Se han detectado algunas necesidades de capacitación en herramientas específic
 Iniciar el desarrollo de las historias de usuario prioritarias
 Continuar con la capacitación y soporte para el equipo
 Refinar el plan de trabajo y establecer metas claras para el siguiente sprint
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+**Sprint 1 Review**
+
+-**Objetivos del Sprint 1:**
+
+Cumplir con las tareas de desarrollo y actualización en backend, frontend y ciberseguridad para la aplicación móvil.
+Incluir la planificación de pruebas y la correcta gestión del proyecto.
+
+-**Logros del Sprint 1:**
+
+Se ha definido el método de autenticación con Auth o JWT, fundamentando su elección.
+Se ha continuado con la estructura de ramas propuesta: main, develop y release.
+Se ha documentado el progreso en el repositorio de GitHub y se han entregado los avances en ciberseguridad.
+
+-**Pruebas y Validaciones:**
+
+Se ha validado la columna Testing QA, que debe estar previa a Done para seguir la secuencia lógica de los pasos.
+Se han documentado y ejecutado casos de prueba (Test Cases), aunque algunos requerían mayor precisión en la redacción:
+Ejemplo: TC001 debe indicar que el usuario tiene una cuenta y suscripción activa, y ha iniciado sesión en la aplicación.
+Se ha observado que la columna PASS/FAIL se completó con NOT RUN debido a que la aplicación aún no tiene funcionalidad. Se requiere que la evidencia haga referencia a capturas de pantalla y se propone un único video por celda para la visualización de resultados.
+Las etiquetas deben hacer referencia a los tipos de prueba aplicados (por ejemplo, #Funcionales, #Login, #Exploratoria, #Usabilidad, etc.).
+
+-**Retos y Desafíos:**
+
+Se han identificado desafíos en la precisión y el acceso a la planilla de Test Cases, que inicialmente no tenía permisos de acceso.
+No se cuenta con evidencia de test cases de Delfina Aricoma y Felix Figueroa.
+
+-**Acciones para el siguiente Sprint:**
+
+Mejorar la redacción de los Test Cases, asegurando que contengan precondiciones claras.
+Revisar y ajustar la planificación de pruebas, estableciendo claramente quién ejecuta y quién diseña cada prueba.
+Actualizar el documento IEEE830 según las sugerencias, agregando descripciones breves a los requerimientos funcionales.
+Disponer la columna Testing en el Kanban, antes de Done.
