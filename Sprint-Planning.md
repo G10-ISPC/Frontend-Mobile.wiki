@@ -97,6 +97,7 @@ El objetivo de este sprint es avanzar en el desarrollo de la aplicación móvil,
 ## Decisiones importantes:
 
 [Documento IEEE830](https://docs.google.com/document/d/19XQrSp-y-b2a1Qh6RwGAVj8oLc8A2nLK/edit#heading=h.kd5a79k0isyo)
+
 ##Aplicaciones Móviles:
 
 **Funcionalidades completas:** Se trabajará en un CRUD funcional tanto para productos/servicios como para clientes/usuarios. Esto incluye diseño y desarrollo.
