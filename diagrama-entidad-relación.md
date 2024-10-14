@@ -3,69 +3,75 @@
 
 
 Requerimientos:
-1.	Registro de usuarios: Cada usuario puede registrarse con su email y contraseña.
-2.	Login: Los usuarios pueden autenticarse mediante sus credenciales (email/contraseña).
-3.	Perfil de usuario: Los usuarios pueden acceder y modificar su perfil.
-4.	Modificación de datos: Los usuarios pueden cambiar su información personal (como dirección y teléfono).
-5.	Baja del sistema: Los usuarios pueden darse de baja, eliminando su cuenta.
-6.	Visualización de productos: Los usuarios pueden ver los productos (aunque no lo mencionas explícitamente, es lógico tener esta funcionalidad).
-Tablas necesarias en tu modelo relacional:
-1.	CustomUser (Usuarios): Gestiona la información de los usuarios.
-2.	Direccion: Guarda las direcciones asociadas a los usuarios.
-3.	auth_group (Grupos): Para gestionar roles y permisos si se necesita en el futuro.
-4.	auth_permission: Para gestionar permisos específicos.
-5.	auth_group_permissions: Relaciona permisos y grupos.
-6.	authtoken_token: Para la autenticación mediante tokens.
-7.	Producto: Para gestionar los productos disponibles en la tienda.
-Relaciones Clave (Explicación):
-•	CustomUser → Direccion: Un usuario puede tener una única dirección. Relación Uno a Uno.
-•	CustomUser → authtoken_token: Un usuario tiene un token de autenticación para poder acceder a la aplicación. Relación Uno a Uno.
-•	auth_group → auth_permission: Los grupos tienen permisos asignados, lo que permite gestionar los roles y accesos de los usuarios de manera más organizada.
-Modelo Relacional Propuesto (DER)
-1. CustomUser (Usuario)
-•	PK: id
-•	Atributos:
-o	password
-o	last_login
-o	is_superuser
-o	username
-o	first_name
-o	last_name
-o	is_staff
-o	is_active
-o	date_joined
-o	email
-o	telefono
-o	FK: direccion_id → Relaciona con Direccion.
+Entidades Necesarias
+CustomUser (Usuarios)
+
+PK: id
+Atributos:
+password
+last_login
+is_superuser
+username
+first_name
+last_name
+is_staff
+is_active
+date_joined
+email
+telefono
+FK: direccion_id → Relaciona con Direccion.
 Relaciones:
-o	FK a Direccion: Relación uno a uno, cada usuario tiene una dirección.
-o	FK a authtoken_token: Relación uno a uno, cada usuario tiene un token de autenticación.
-2. Direccion
-•	PK: id_direccion
-•	Atributos:
-o	calle
-o	numero
+Relación uno a uno (1:1) con Direccion: Cada usuario puede tener una única dirección asociada.
+Relación uno a uno (1:1) con authtoken_token: Cada usuario tiene un token de autenticación para acceder a la aplicación.
+Direccion
+
+PK: id_direccion
+Atributos:
+calle
+numero
 Relaciones:
-o	FK desde CustomUser: Relación uno a uno, cada usuario puede tener una dirección.
-3. Producto
-•	PK: id_producto
-•	Atributos:
-o	nombre_producto
-o	descripcion
-o	precio
-4. auth_group
-•	PK: id
-•	Atributos: name
+Relación uno a uno (1:1) con CustomUser: Cada dirección está asociada a un único usuario.
+Producto
+
+PK: id_producto
+Atributos:
+nombre_producto
+descripcion
+precio
 Relaciones:
-o	FK a auth_permission (vía tabla intermedia auth_group_permissions): Relación muchos a muchos, cada grupo puede tener múltiples permisos y cada permiso puede pertenecer a varios grupos.
-5. auth_permission
-•	PK: id
-•	Atributos:
-o	name
-o	content_type_id
-o	codename
-6. authtoken_token
-•	PK: key
-•	Atributos:
-o	user_id (FK a CustomUser)
-o	created
+Relación uno a muchos (1
+) con Administrador: Un administrador puede ver, crear, modificar y eliminar múltiples productos en la aplicación.
+auth_group
+
+PK: id
+Atributos:
+name
+Relaciones:
+Relación muchos a muchos (M
+) con auth_permission: Los grupos pueden tener múltiples permisos y cada permiso puede pertenecer a varios grupos, gestionado a través de la tabla intermedia auth_group_permissions.
+auth_permission
+
+PK: id
+Atributos:
+name
+content_type_id
+codename
+auth_group_permissions
+
+PK: id (composición de id de auth_group y id de auth_permission)
+Relaciones:
+Relación muchos a uno (N:1) con auth_group: Cada grupo puede tener múltiples permisos.
+Relación muchos a uno (N:1) con auth_permission: Cada permiso puede pertenecer a varios grupos.
+authtoken_token
+
+PK: key
+Atributos:
+user_id (FK a CustomUser)
+created
+Relaciones Clave
+CustomUser → Direccion: Un usuario puede tener una única dirección, estableciendo una relación uno a uno (1:1).
+CustomUser → authtoken_token: Un usuario tiene un token de autenticación para poder acceder a la aplicación, creando también una relación uno a uno (1:1).
+auth_group → auth_permission: Los grupos tienen permisos asignados, lo que permite gestionar los roles y accesos de los usuarios de manera más organizada. Esta relación es de muchos a muchos (M
+).
+Administrador → Producto: Un administrador puede gestionar múltiples productos, lo que implica que puede ver, crear, modificar y eliminar productos. Esta relación es de uno a muchos (1
+).
