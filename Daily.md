@@ -161,7 +161,7 @@ Planning
 - Juarez Manescotto
 - Ponce
 
-##Puntos tratados
+## Puntos tratados
 
 1.**inicio de Sprint**
 - Se leen los requerimientos del Sprint 2
@@ -188,6 +188,9 @@ Planning
 - Juarez Manescotto
 - Ponce
 
+
+## Puntos tratados
+
 1. **Errores de github**
 - Reasignacion de TK 
 
@@ -213,13 +216,16 @@ Planning
 - Juarez Manescotto
 - Ponce
 
+
+## Puntos tratados
+
 1. **Github**
 - Se intenta resolver problema en los commit de GitHub. No se logro. 
 
 2. **Documentacion**
 - Se lee la documentacion en grupo para detectar errores.
 
-3. *Android Studio*
+3. **Android Studio**
 - Revisamos el proyecto de una compañera para resolver los errores de conexion.
 
 
