@@ -163,7 +163,7 @@ Planning
 
 ## Puntos tratados
 
-1.**inicio de Sprint**
+1.**Inicio de Sprint**
 - Se leen los requerimientos del Sprint 2
 
 2.**Backlog**
