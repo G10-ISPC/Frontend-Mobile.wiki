@@ -146,3 +146,80 @@
 
 -------------------------------------------------------------------------------------------------------------
 
+
+# Daily Stand-Up - 04 de octubre de 2024
+
+Planning
+
+**Participantes:**
+- Aricoma
+- Arévalo
+- Cevasco
+- Cos
+- Cruz
+- Gulle
+- Juarez Manescotto
+- Ponce
+
+##Puntos tratados
+
+1.**inicio de Sprint**
+- Se leen los requerimientos del Sprint 2
+
+2.**Backlog**
+- Se define backlog del sprint. 
+
+3.**Material de estudio**
+- Se comparte material necesario para realizar las tareas.
+
+4.**Tareas**
+- Se distribuyen las tareas.
+-------------------------------------------------------------------------------------------------------------
+
+# Daily Stand-Up - 12 de octubre de 2024
+
+**Participantes:**
+- Aricoma
+- Arévalo
+- Cevasco
+- Cos
+- Cruz
+- Gulle
+- Juarez Manescotto
+- Ponce
+
+1. **Errores de github**
+- Reasignacion de TK 
+
+2. **Android Studio**
+- Se revisan algunos problemas de estructura de archivos y se resuelven en conjunto.
+
+3. **Resolucion de problmeas**
+- Se ayudo a un compañero que tenia problemas con el emulador
+
+
+
+-------------------------------------------------------------------------------------------------------------
+
+# Daily Stand-Up - 15 de octubre de 2024
+
+**Participantes:**
+- Aricoma
+- Arévalo
+- Cevasco
+- Cos
+- Cruz
+- Gulle
+- Juarez Manescotto
+- Ponce
+
+1. **Github**
+- Se intenta resolver problema en los commit de GitHub. No se logro. 
+
+2. **Documentacion**
+- Se lee la documentacion en grupo para detectar errores.
+
+3. *Android Studio*
+- Revisamos el proyecto de una compañera para resolver los errores de conexion.
+
+
