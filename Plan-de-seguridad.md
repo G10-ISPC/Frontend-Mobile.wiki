@@ -2,7 +2,7 @@
 
 El objetivo es desarrollar un conjunto de políticas y medidas para proteger la aplicación móvil de vulnerabilidades y ataques, asegurando la seguridad de los datos y las transacciones, y garantizando una autenticación segura mediante JWT. 
 
-Actualmente no se ha creado un Equipo de Seguridad que se encargue especificamente de las tareas relacionadas con la ciberseguridad, pero con el fin de presentar un modelo de ciberseguridad completo se incluye este concepto. En caso de avanzar con el proyecto se tiene que crea un Equipo de Seguridad para garantizar que dichas politicas puedan ser llevadas a cabo en su totalidad. 
+Actualmente no se ha creado un Equipo de Seguridad que se encargue especificamente de las tareas relacionadas con la seguridad, pero con el fin de presentar un Plan de Seguridad completo se incluye este concepto. En caso de avanzar con el proyecto se tiene que crea un Equipo de Seguridad para garantizar que dichas politicas puedan ser llevadas a cabo en su totalidad. 
 
 ## 1. Política: Validación de Inputs
 
