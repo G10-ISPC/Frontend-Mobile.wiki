@@ -1,114 +1,130 @@
 
 
-El objetivo es desarrollar un conjunto de políticas y medidas para proteger la aplicación móvil de vulnerabilidades y ataques, asegurando la seguridad de los datos y las transacciones, y garantizando una autenticación segura mediante JWT.
+El objetivo es desarrollar un conjunto de políticas y medidas para proteger la aplicación móvil de vulnerabilidades y ataques, asegurando la seguridad de los datos y las transacciones, y garantizando una autenticación segura mediante JWT. 
 
-### 1. Política: Validación de Inputs
+Actualmente no se ha creado un Equipo de Seguridad que se encargue especificamente de las tareas relacionadas con la ciberseguridad, pero con el fin de presentar un modelo de ciberseguridad completo se incluye este concepto. En caso de avanzar con el proyecto se tiene que crea un Equipo de Seguridad para garantizar que dichas politicas puedan ser llevadas a cabo en su totalidad. 
 
-**Vulnerabilidad Prevenida:**
+1. Política: Validación de Inputs
 
-- Inyección SQL.
+Vulnerabilidad Prevenida: Inyección SQL Medidas: Validar tipos de datos, longitudes y formatos.
 
-Se deben validar todos los inputs que recibe la aplicación, tanto en el frontend como en el backend, para prevenir que usuarios malintencionados inserten código malicioso.
+Frecuencia de Revisión/Ejecución:
 
-**Medidas:**
+Diariamente durante el desarrollo.
 
-Validar tipos de datos, longitudes y formatos.
+Semanalmente durante el mantenimiento.
 
-### 2. Política: Autenticación basada en JWT
+Requerimiento de Usuario: Los usuarios no solicitarán explícitamente, pero es esencial para prevenir inyecciones SQL.
 
-**Vulnerabilidad Prevenida:**
+Responsables:
 
-- Ataques de sesión (secuestro de sesión).
-- Ataques de fuerza bruta (DDOS).
+Equipo de Desarrollo Frontend.
 
-Usar tokens JWT para autenticar a los usuarios, de modo que la autenticación no dependa de sesiones en el servidor. Cada token tendrá una duración limitada para aumentar la seguridad.
+Equipo de Desarrollo Backend.
 
-**Medidas:**
+2. Política: Autenticación basada en JWT
 
-Implementar JWT en el backend.
+Vulnerabilidad Prevenida: Ataques de sesión (secuestro de sesión), Ataques de fuerza bruta (DDOS) Medidas: Implementar JWT en el backend, usar un secreto fuerte para firmar los tokens, utilizar refresh tokens.
 
-Los tokens deben incluir información mínima y ser firmados con un secreto fuerte.
+Frecuencia de Revisión/Ejecución:
 
-Utilizar un mecanismo de renovación (refresh tokens) para mantener sesiones seguras sin necesidad de autenticar constantemente.
+Mensualmente para revisar la seguridad de los tokens.
 
-### 3. Política: Protección de Datos en Tránsito con HTTPS
+Cada 6 meses para evaluar y actualizar el mecanismo de autenticación.
 
-**Vulnerabilidad Prevenida:**
+Requerimiento de Usuario: Solicitada por la mayoría de los usuarios para una sesión segura.
 
-- Interceptación de datos (man-in-the-middle attacks).
-- Robo de datos en tránsito.
+Responsables:
 
-Toda la comunicación entre el cliente y el backend debe estar cifrada usando HTTPS para evitar que los datos puedan ser interceptados y manipulados por atacantes.
+Equipo de Desarrollo Backend.
 
-**Medidas:**
+Equipo de Seguridad.
 
-Configurar un certificado SSL para asegurar la comunicación.
+3. Política: Protección de Datos en Tránsito con HTTPS
 
-Verificar que los datos sensibles (como contraseñas) estén cifrados antes de ser transmitidos.
+Vulnerabilidad Prevenida: Interceptación de datos (man-in-the-middle attacks), Robo de datos en tránsito Medidas: Configurar un certificado SSL, cifrar los datos sensibles.
 
-### 4. Política: Gestión de Accesos y Privilegios Mínimos
+Frecuencia de Revisión/Ejecución:
 
-**Vulnerabilidad Prevenida:**
+Anualmente para renovar certificados SSL.
 
-- Elevación de privilegios.
-- Acceso no autorizado a datos sensibles.
+Cada 3 meses para verificar la configuración de HTTPS.
 
-Implementar un sistema de gestión de roles y privilegios, asegurando que cada usuario tenga acceso solo a las funcionalidades y datos que necesita.
+Requerimiento de Usuario: No necesariamente solicitada, pero crucial para la seguridad de la comunicación.
 
-**Medidas:**
+Responsables:
 
-En Django, usar el sistema de permisos y autenticación incorporado.
+Equipo de Infraestructura.
 
-Definir roles específicos (administrador, cliente, etc.) y asignar permisos según las necesidades.
+Equipo de Seguridad.
 
-Revisar regularmente los accesos y realizar auditorías para verificar que los usuarios no tengan más privilegios de los necesarios.
+4. Política: Gestión de Accesos y Privilegios Mínimos
 
-### 5. Política: Protección contra Cross-Site Request Forgery (CSRF)
+Vulnerabilidad Prevenida: Elevación de privilegios, Acceso no autorizado a datos sensibles Medidas: Implementar un sistema de gestión de roles y permisos, auditorías regulares de accesos.
 
-**Vulnerabilidad Prevenida:**
+Frecuencia de Revisión/Ejecución:
 
-- CSRF (Cross-Site Request Forgery).
+Mensualmente para revisar los accesos.
 
-Implementar protección contra CSRF en todas las solicitudes del cliente que interactúen con el servidor.
+Cada 6 meses para realizar auditorías.
 
-**Medidas:**
+Requerimiento de Usuario: Los usuarios no suelen solicitar controles de acceso específicos, pero deben implementarse para proteger datos sensibles.
 
-En Django, habilitar el middleware de protección CSRF para las rutas que lo requieran.
+Responsables:
 
-Enviar el token CSRF junto con las solicitudes POST para verificar que las acciones sean realizadas por el usuario autenticado.
+Equipo de Desarrollo Backend.
 
-### 6. Política: Auditoría y Monitoreo de Seguridad
+Equipo de Seguridad.
 
-**Vulnerabilidad Prevenida:**
+5. Política: Protección contra Cross-Site Request Forgery (CSRF)
 
-- Acceso no autorizado.
-- Ataques persistentes (Persistent Threats).
+Vulnerabilidad Prevenida: CSRF (Cross-Site Request Forgery) Medidas: Habilitar el middleware de protección CSRF en Django, enviar tokens CSRF con solicitudes POST.
 
-Implementar sistemas de monitoreo y auditoría que registren los intentos de acceso y las acciones que realicen los usuarios, para detectar patrones sospechosos.
+Frecuencia de Revisión/Ejecución:
 
-**Medidas:**
+Diariamente durante el desarrollo.
 
-Registrar toda la actividad en el backend, como intentos de login fallidos y accesos a datos sensibles.
+Semanalmente durante el mantenimiento.
 
-Usar herramientas para monitoreo y detección de vulnerabilidades en tiempo real.
+Requerimiento de Usuario: Los usuarios no suelen ser conscientes de esta vulnerabilidad, pero su implementación es fundamental.
 
-Configurar alertas para actividades inusuales, como múltiples intentos de login fallidos en poco tiempo.
+Responsables:
 
-### 7. Política: Pruebas de Seguridad y Pentesting
+Equipo de Desarrollo Backend.
 
-**Vulnerabilidad Prevenida:**
+Equipo de Seguridad.
 
-- Vulnerabilidades desconocidas.
+6. Política: Auditoría y Monitoreo de Seguridad
+Vulnerabilidad Prevenida: Acceso no autorizado, Ataques persistentes (Persistent Threats) Medidas: Implementar sistemas de monitoreo y auditoría, configurar alertas para actividades inusuales.
 
-Realizar pruebas de penetración periódicas para identificar nuevas vulnerabilidades que puedan haber surgido durante el ciclo de desarrollo o implementación de nuevas funcionalidades.
+Frecuencia de Revisión/Ejecución:
 
-**Medidas:**
+Continuamente para monitoreo en tiempo real.
 
-Utilizar herramientas para realizar pruebas de vulnerabilidades en la aplicación.
+Mensualmente para revisar los logs.
 
-Realizar análisis de seguridad automatizados del código.
+Requerimiento de Usuario: No solicitada por los usuarios, pero necesaria para detectar y responder a amenazas.
 
-Asegurar que las dependencias de se mantengan actualizadas y libres de vulnerabilidades conocidas.
+Responsables:
+
+Equipo de Seguridad.
+
+7. Política: Pruebas de Seguridad y Pentesting
+Vulnerabilidad Prevenida: Vulnerabilidades desconocidas Medidas: Realizar pruebas de penetración periódicas, análisis de seguridad automatizados, mantener actualizadas las dependencias.
+
+Frecuencia de Revisión/Ejecución:
+
+Anualmente para pruebas de penetración.
+
+Continuamente para análisis automatizados.
+
+Requerimiento de Usuario: Los usuarios no suelen solicitarlas, pero son esenciales para identificar y mitigar nuevas vulnerabilidades.
+
+Responsables:
+
+Equipo de Seguridad.
+
+Equipo de Desarrollo.
+
 
 Este plan de seguridad garantiza la protección contra las principales vulnerabilidades de la aplicación Android con backend en Django, asegurando una autenticación segura mediante JWT y siguiendo buenas prácticas de seguridad en el tratamiento de datos, accesos y comunicación en la red.
-
