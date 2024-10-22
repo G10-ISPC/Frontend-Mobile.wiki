@@ -3,70 +3,112 @@ El objetivo es desarrollar un conjunto de políticas y medidas para proteger la 
 ## 1. Política: Validación de Inputs
 
 Vulnerabilidad Prevenida:
+
 Inyección SQL.
+
 Se deben validar todos los inputs que recibe la aplicación, tanto en el frontend como en el backend, para prevenir que usuarios malintencionados inserten código malicioso.
+
 Medidas:
+
 Validar tipos de datos, longitudes y formatos.
 
 ## 2. Política: Autenticación basada en JWT
 
 Vulnerabilidad Prevenida:
+
 Ataques de sesión (secuestro de sesión).
+
 Ataques de fuerza bruta (DDOS).
-Usar tokens JWT para autenticar a los usuarios, de modo que la autenticación no dependa de sesiones en el servidor. Cada token tendrá una duración limitada para aumentar la seguridad.
+
+Usar tokens JWT para autenticar a los usuarios, de modo que la autenticación no dependa de sesiones en el servidor. Cada token tendrá una duración 
+limitada para aumentar la seguridad.
+
 Medidas:
+
 Implementar JWT en el backend.
+
 Los tokens deben incluir información mínima y ser firmados con un secreto fuerte.
+
 Utilizar un mecanismo de renovación (refresh tokens) para mantener sesiones seguras sin necesidad de autenticar constantemente.
 
 ## 3. Política: Protección de Datos en Tránsito con HTTPS
 
 Vulnerabilidad Prevenida:
+
 Interceptación de datos (man-in-the-middle attacks).
+
 Robo de datos en tránsito.
+
 Toda la comunicación entre el cliente y el backend debe estar cifrada usando HTTPS para evitar que los datos puedan ser interceptados y manipulados por atacantes.
+
 Medidas:
+
 Configurar un certificado SSL para asegurar la comunicación.
+
 Verificar que los datos sensibles (como contraseñas) estén cifrados antes de ser transmitidos.
 
 ## 4. Política: Gestión de Accesos y Privilegios Mínimos
 
 Vulnerabilidad Prevenida:
+
 Elevación de privilegios.
+
 Acceso no autorizado a datos sensibles.
+
 Implementar un sistema de gestión de roles y privilegios, asegurando que cada usuario tenga acceso solo a las funcionalidades y datos que necesita.
+
 Medidas:
+
 En Django, usar el sistema de permisos y autenticación incorporado.
+
 Definir roles específicos (administrador, cliente, etc.) y asignar permisos según las necesidades.
+
 Revisar regularmente los accesos y realizar auditorías para verificar que los usuarios no tengan más privilegios de los necesarios.
 
 ## 5. Política: Protección contra Cross-Site Request Forgery (CSRF)
 
 Vulnerabilidad Prevenida:
+
 CSRF (Cross-Site Request Forgery).
+
 Implementar protección contra CSRF en todas las solicitudes del cliente que interactúen con el servidor.
+
 Medidas:
+
 En Django, habilitar el middleware de protección CSRF para las rutas que lo requieran.
+
 Enviar el token CSRF junto con las solicitudes POST para verificar que las acciones sean realizadas por el usuario autenticado.
 
 ## 6. Política: Auditoría y Monitoreo de Seguridad
 
 Vulnerabilidad Prevenida:
+
 Acceso no autorizado.
+
 Ataques persistentes (Persistent Threats).
+
 Implementar sistemas de monitoreo y auditoría que registren los intentos de acceso y las acciones que realicen los usuarios, para detectar patrones sospechosos.
+
 Medidas:
+
 Registrar toda la actividad en el backend, como intentos de login fallidos y accesos a datos sensibles.
+
 Usar herramientas para monitoreo y detección de vulnerabilidades en tiempo real.
+
 Configurar alertas para actividades inusuales, como múltiples intentos de login fallidos en poco tiempo.
 
 ## 7. Política: Pruebas de Seguridad y Pentesting
 
 Vulnerabilidad Prevenida:
+
 Vulnerabilidades desconocidas.
+
 Realizar pruebas de penetración periódicas para identificar nuevas vulnerabilidades que puedan haber surgido durante el ciclo de desarrollo o implementación de nuevas funcionalidades.
+
 Medidas:
+
 Utilizar herramientas para realizar pruebas de vulnerabilidades en la aplicación.
+
 Realizar análisis de seguridad automatizados del código.
 
 
