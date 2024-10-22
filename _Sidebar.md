@@ -1,8 +1,8 @@
 # INICIO
 
 ## NUESTRA APLICACIÓN
-* [Video Presentación de RiccoApp](https://youtu.be/PupEwWpnG0c)
-* [RiccoApp](https://www.youtube.com/watch?v=DL9KUXR6U98)
+* [Video Presentación de RiccoApp con Funcionalidad](https://youtu.be/PupEwWpnG0c)
+* [Video RiccoApp Estatico](https://www.youtube.com/watch?v=DL9KUXR6U98)
 
 ## CEREMONIAS SCRUM
 * [Sprint Planning](sprint-planning)
