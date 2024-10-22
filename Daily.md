@@ -229,3 +229,20 @@ Planning
 - Revisamos el proyecto de una compañera para resolver los errores de conexion.
 
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+# Daily Stand-Up - 21 de Octubre de 2024
+
+**Participantes:**
+
+* Aricoma
+* Arévalo
+* Cevasco
+* Cos
+* Cruz
+* Gulle
+* Juarez Manescotto
+* Ponce
+
+**## Puntos Tratados:**
+1. Se realizó el video grupal que muestra las funcionalidades principales de la aplicación.
+2. Se verifico nuevamente la planilla de test case.
