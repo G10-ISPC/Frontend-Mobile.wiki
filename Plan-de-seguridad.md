@@ -1,5 +1,7 @@
 El objetivo es desarrollar un conjunto de políticas y medidas para proteger la aplicación móvil de vulnerabilidades y ataques, asegurando la seguridad de los datos y las transacciones, y garantizando una autenticación segura mediante JWT.
 
+Se incluye Sistema de Gestión de Riesgos de la Aplicación Móvil, asignando la frecuencia en la cual debe ejecutarse/revisarse la tarea y que sector del equipo se encarga de dicha tarea. 
+
 ## 1. Política: Validación de Inputs
 
 **Vulnerabilidad Prevenida:**
