@@ -243,6 +243,6 @@ Planning
 * Juarez Manescotto
 * Ponce
 
-**## Puntos Tratados:**
+## Puntos Tratados:
 1. Se realizó el video grupal que muestra las funcionalidades principales de la aplicación.
 2. Se verifico nuevamente la planilla de test case.
