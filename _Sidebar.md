@@ -1,7 +1,7 @@
 # INICIO
 
 ## NUESTRA APLICACIÓN
-* [RiccoApp](https://youtu.be/PupEwWpnG0c)
+* [Video Presentación de RiccoApp](https://youtu.be/PupEwWpnG0c)
 * [RiccoApp](https://www.youtube.com/watch?v=DL9KUXR6U98)
 
 ## CEREMONIAS SCRUM
