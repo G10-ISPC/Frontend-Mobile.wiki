@@ -43,7 +43,7 @@ El sistema de autorización se basa en los roles del usuario (admin o cliente), 
 
 •	Admin: Puede gestionar productos, usuarios y acceder al panel administrativo.
 
-•	Cliente: Puede visualizar productos y realizar compras.
+•	Cliente: Puede visualizar productos, gestionar y eliminar su cuenta.
 
 ### Control en Backend
 
