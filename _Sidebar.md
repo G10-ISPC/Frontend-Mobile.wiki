@@ -24,7 +24,6 @@
 * [Guías de Instalación](guías-de-instalación)
 * [Arquitectura del Sistema](arquitectura-del-sistema)
 * [Guías de Contribución](guías-de-contribución)
-* [Testing](testing)
 * [Mockup Figma](https://www.figma.com/design/uCmEEUZkR1uyydcwfabKlv/Ricco?node-id=0-1&node-type=canvas)
 
 
@@ -36,7 +35,8 @@
 * [Interrelación Ciberseguridad y Proyecto](interrelación-ciberseguridad-y-proyecto)
 
 ## TESTiNG
-[Automatización de accesibilidad](Automatización-de-accesibilidad)
+* [Automatización de accesibilidad](Automatización-de-accesibilidad)
+* [Testing](testing)
 
 ## SOBRE BASE DE DATOS
 * [Data Base](data-base)
