@@ -47,7 +47,7 @@ El sistema de autorización se basa en los roles del usuario (admin o cliente), 
 
 ### Control en Backend
 
-Se aplican permisos personalizados en las vistas de Django Rest Framework. Los usuarios solo pueden acceder a ciertas funcionalidades según su rol, mediante clases como IsAdmin y IsClient, que aseguran que solo los usuarios autorizados puedan realizar determinadas operaciones.
+Se aplican permisos personalizados en las vistas de Django Rest Framework. Los usuarios solo pueden acceder a ciertas funcionalidades según su rol, mediante clases como IsAdmin e IsClient, que aseguran que solo los usuarios autorizados puedan realizar determinadas operaciones.
 
 
 ![image](https://github.com/user-attachments/assets/27dcd9cf-e66f-4027-9e81-8125e962b60a)
