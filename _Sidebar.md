@@ -34,7 +34,7 @@
 * [Interrelación Ciberseguridad y Testing](interrelación-ciberseguridad-y-testing)
 * [Interrelación Ciberseguridad y Proyecto](interrelación-ciberseguridad-y-proyecto)
 
-## TESTiNG
+## TESTING
 * [Automatización de accesibilidad](Automatización-de-accesibilidad)
 * [Testing](testing)
 
