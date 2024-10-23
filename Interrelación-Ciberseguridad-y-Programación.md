@@ -71,14 +71,8 @@ C)	 Protección de Datos en Tránsito: Uso de HTTPS
 
 ### Medidas Implementadas
 
-•	Certificados SSL: Configuración de HTTPS en el servidor backend.
+•       Configuración de HTTP en el servidor backend.
 
-•	Cifrado de datos sensibles: Asegurando que toda la comunicación se realice de manera segura utilizando HTTPS.
-
-### Frecuencia de Revisión
-
-•	Anualmente: Renovar certificados SSL.
-
-•	Cada 3 meses: Verificar la configuración de HTTPS y asegurar que esté funcionando correctamente.
+•	Cifrado de datos sensibles: Asegurando que toda la comunicación se realice de manera segura utilizando HTTP.
 
 
