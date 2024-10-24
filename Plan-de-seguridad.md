@@ -187,4 +187,22 @@ Continuamente para análisis automatizados.
 
 * Equipo de Backend.
 
+## 8. Copias de seguridad (Backup)
+
+**Vulnerabilidad Prevenida:**
+
+Pérdida de datos por fallos o ataques.
+
+**Medidas:** 
+
+Realizar copias de seguridad periódicas de la base de datos y los archivos críticos, asegurando la encriptación de las copias y pruebas regulares de restauración.
+
+**Frecuencia de Revisión/Ejecución:**
+
+Semanalmente para copias de seguridad. Trimestralmente para pruebas de restauración.
+
+**Responsables:** 
+
+* Equipo de Desarrollo Backend.
+
 Este plan de seguridad garantiza la protección contra las principales vulnerabilidades de la aplicación Android con backend en Django, asegurando una autenticación segura mediante JWT y siguiendo buenas prácticas de seguridad en el tratamiento de datos, accesos y comunicación en la red.
