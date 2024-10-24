@@ -48,39 +48,88 @@ Actividad: Hacer un rápido repaso de las acciones acordadas y asegurarse de que
 
 Sprint Retrospective - Sprint 1
 
-Introducción (5-10 min)
+1. Introducción (5-10 min)
 Objetivo: Reflexionar sobre los logros y desafíos del Sprint 1, y planificar mejoras para el próximo sprint.
 Actividad: Breve introducción a la retrospectiva, recordando los objetivos y entregables del Sprint 1.
 Revisión de logros (10-15 min)
 Objetivo: Reconocer los éxitos y el trabajo realizado durante el Sprint 1.
 
-Logros destacados:
+2. Logros destacados:
 Se han desarrollado las historias de usuario prioritarias.
 El equipo ha recibido capacitación y soporte en herramientas específicas.
 Se ha refinado el plan de trabajo y establecido metas claras.
 Actividad: Cada miembro del equipo puede destacar un aspecto positivo que contribuyó al éxito del Sprint 1.
 
-Identificación de áreas de mejora (15-20 min)
+3. Identificación de áreas de mejora (15-20 min)
 Objetivo: Reflexionar sobre los retos y desafíos encontrados.
 Desafíos identificados:
 Dificultades en la integración de componentes.
 Requisitos de testing adicionales.
 Actividad: Discusión abierta para entender por qué surgieron estos desafíos y cómo podrían haberse mitigado. Formato sugerido: Método "Stop, Start, Continue".
 
-Pruebas y validaciones (10-15 min)
+4. Pruebas y validaciones (10-15 min)
 Objetivo: Validar los elementos clave definidos durante el sprint.
 Pruebas realizadas:
 Se han realizado pruebas unitarias y de integración.
 Los stakeholders han validado los avances.
 Actividad: Revisar las validaciones realizadas y evaluar si es necesario hacer algún ajuste.
 
-Definición de acciones de mejora (15-20 min)
+5. Definición de acciones de mejora (15-20 min)
 Objetivo: Plantear acciones concretas para resolver los desafíos del Sprint 1 y mejorar en el próximo sprint.
 Acciones acordadas para el siguiente sprint:
 Implementar pruebas automatizadas.
 Establecer un proceso de revisión de código.
 Actividad: Asignar responsables para cada una de las acciones y establecer fechas límite.
 
-Cierre (5 min)
+6. Cierre (5 min)
 Objetivo: Agradecer al equipo por su participación y recordar los compromisos adquiridos para el siguiente sprint.
 Actividad: Hacer un rápido repaso de las acciones acordadas.
+
+Sprint Retrospective - Sprint 2
+
+1. Introducción (5-10 min)
+Objetivo: Reflexionar sobre los logros y desafíos del Sprint 2, y planificar mejoras para el próximo sprint.
+Actividad: Breve introducción a la retrospectiva, recordando los objetivos y entregables del Sprint 2.
+
+2. Revisión de logros (10-15 min)
+Objetivo: Reconocer los éxitos y el trabajo realizado durante el Sprint 2.
+Logros destacados:
+Se han implementado pruebas automatizadas.
+Se ha establecido un proceso de revisión de código.
+Actividad: Cada miembro del equipo puede destacar un aspecto positivo que contribuyó al éxito del Sprint 2.
+
+3. Identificación de áreas de mejora (15-20 min)
+Objetivo: Reflexionar sobre los retos y desafíos encontrados.
+Desafíos identificados:
+Dificultades en la gestión de dependencias.
+Mejoras en la documentación.
+Actividad: Discusión abierta para entender por qué surgieron estos desafíos y cómo podrían haberse mitigado. Formato sugerido: Método "Stop, Start, Continue".
+
+4. Pruebas y validaciones (10-15 min)
+Objetivo: Validar los elementos clave definidos durante el sprint.
+Pruebas realizadas:
+Se han realizado pruebas de seguridad.
+Los stakeholders han validado los avances.
+Actividad: Revisar las validaciones realizadas y evaluar si es necesario hacer algún ajuste.
+
+5. Definición de acciones de mejora (15-20 min)
+Objetivo: Plantear acciones concretas para resolver los desafíos del Sprint 2 y mejorar en el próximo sprint.
+Acciones acordadas para el siguiente sprint:
+Implementar un sistema de gestión de dependencias.
+Mejorar la documentación del proyecto.
+Actividad: Asignar responsables para cada una de las acciones y establecer fechas límite.
+
+6. Cierre (5 min)
+Objetivo: Agradecer al equipo por su participación y recordar los compromisos adquiridos para el siguiente sprint.
+Actividad: Hacer un rápido repaso de las acciones acordadas y asegurarse de que todos entiendan sus responsabilidades.
+Seguimiento
+Revisar el progreso de las acciones acordadas en el próximo sprint.
+Evaluar la efectividad de las mejoras implementadas.
+
+Responsables
+Carla: Implementar sistema de gestión de dependencias.
+Ernesto: Mejorar documentación del proyecto.
+
+Fechas límite
+23/10/24: Implementación del sistema de gestión de dependencias.
+23/10/24: Finalización de la documentación del proyecto.
