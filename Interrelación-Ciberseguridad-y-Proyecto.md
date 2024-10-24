@@ -26,7 +26,7 @@ _Relación con el requerimiento de usuario:_ Este es uno de los pocos requerimie
 
 ## 3. Protección de Datos en Tránsito con HTTPS
 
-_Relación con el requerimiento de usuario: _Aunque los usuarios rara vez piden explícitamente el uso de HTTPS, esta es una medida crucial para proteger la confidencialidad y la integridad de los datos mientras viajan entre el cliente y el servidor.
+_Relación con el requerimiento de usuario:_ Aunque los usuarios rara vez piden explícitamente el uso de HTTPS, esta es una medida crucial para proteger la confidencialidad y la integridad de los datos mientras viajan entre el cliente y el servidor.
 
 
 **Acciones clave:**
@@ -37,7 +37,7 @@ _Relación con el requerimiento de usuario: _Aunque los usuarios rara vez piden 
 
 ## 4. Gestión de Accesos y Privilegios Mínimos
 
-_Relación con el requerimiento de usuario: _Los usuarios no suelen solicitar de forma explícita un control detallado de acceso, pero es esencial implementar un sistema de gestión de roles y privilegios para proteger los datos sensibles.
+_Relación con el requerimiento de usuario:_ Los usuarios no suelen solicitar de forma explícita un control detallado de acceso, pero es esencial implementar un sistema de gestión de roles y privilegios para proteger los datos sensibles.
 
 **Acciones clave:**
 
@@ -66,7 +66,7 @@ _Relación con el requerimiento de usuario:_ Aunque no es solicitado directament
 
 ## 7. Pruebas de Seguridad y Pentesting
 
-_Relación con el requerimiento de usuario: _Los usuarios rara vez solicitan pruebas de seguridad explícitamente, pero realizar pentesting (pruebas de penetración) periódicamente es una práctica esencial para identificar vulnerabilidades desconocidas que podrían surgir durante el desarrollo o la implementación de nuevas funcionalidades.
+_Relación con el requerimiento de usuario:_ Los usuarios rara vez solicitan pruebas de seguridad explícitamente, pero realizar pentesting (pruebas de penetración) periódicamente es una práctica esencial para identificar vulnerabilidades desconocidas que podrían surgir durante el desarrollo o la implementación de nuevas funcionalidades.
 
 
 **Acciones clave:**
