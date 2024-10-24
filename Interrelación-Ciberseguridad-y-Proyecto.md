@@ -24,16 +24,14 @@ _Relación con el requerimiento de usuario:_ Este es uno de los pocos requerimie
 * Implementar mecanismos de renovación de tokens.
 * Limitar la información incluida en los tokens para minimizar el riesgo en caso de intercepción.
 
-## 3. Protección de Datos en Tránsito con HTTPS
+## 3. Protección de Datos en Tránsito con HTTP
 
-_Relación con el requerimiento de usuario:_ Aunque los usuarios rara vez piden explícitamente el uso de HTTPS, esta es una medida crucial para proteger la confidencialidad y la integridad de los datos mientras viajan entre el cliente y el servidor.
+_Relación con el requerimiento de usuario:_ Aunque los usuarios rara vez piden explícitamente el uso de HTTP, esta es una medida crucial para proteger la confidencialidad y la integridad de los datos mientras viajan entre el cliente y el servidor.
 
 
 **Acciones clave:**
 
-* Configurar un certificado SSL válido para la comunicación cifrada.
 * Verificar que la transmisión de datos sensibles esté cifrada.
-* Monitorear el estado de los certificados SSL y renovarlos antes de su vencimiento.
 
 ## 4. Gestión de Accesos y Privilegios Mínimos
 
