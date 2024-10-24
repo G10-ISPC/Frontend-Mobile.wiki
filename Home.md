@@ -25,7 +25,6 @@ Con una interfaz de usuario interactiva y optimizada, la aplicación garantiza u
 | Cos Mariana | Análisis, Diseño y Programación |
 | Cruz Laura Patricia | Análisis, Diseño y Programación |
 | Gulle Melisa | Análisis, Diseño y Programación |
-| Figueroa Félix Antonio | Análisis, Diseño y Programación |
 | Juarez Manescotto Micaela Ines | Análisis, Diseño y Programación |
 | Ponce Dalma Florencia del Valle | Análisis, Diseño y Programación |
 
