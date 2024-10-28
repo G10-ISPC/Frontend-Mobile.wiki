@@ -41,7 +41,7 @@ En este Sprint 2, hemos continuado el desarrollo de la aplicación (APP), asegur
 
 **Aplicaciones Móviles**
 
-1.      Funcionalidades completas: Se ha completado el diseño y desarrollo integrado de la aplicación, con las siguientes mejoras:
+1.Funcionalidades completas: Se ha completado el diseño y desarrollo integrado de la aplicación, con las siguientes mejoras:
 	
 CRUD básico funcional: Se implementaron dos módulos:
 
