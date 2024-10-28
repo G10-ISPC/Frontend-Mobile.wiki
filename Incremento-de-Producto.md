@@ -30,3 +30,56 @@ Desde el punto de vista de ciberseguridad, se diseñó un plan de seguridad deta
 En lo que respecta a la gestión del proyecto, se realizó el merge de los avances a la rama main, siguiendo el esquema de branching propuesto, y asegurando que la rama contenga la versión estable y productiva del proyecto. Hemos respetado el sistema de branching con las ramas main, develop y release, y sugerido la creación de ramas adicionales por funcionalidad o desarrollador cuando sea necesario. Además, hemos mantenido actualizado el documento IEEE830, reflejando los avances técnicos y las políticas de seguridad implementadas.
 
 Por último, se actualizaron los milestones, los issues y el kanban, asegurando un flujo ordenado de trabajo entre las columnas Product Backlog, ToDo, In Progress, Testing (QA) y Done. La wiki del proyecto también ha sido actualizada para reflejar los avances individuales y del equipo en cada área.
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+## Incremento del Producto - Sprint 2
+
+En este Sprint 2, hemos continuado el desarrollo de la aplicación (APP), asegurando su correcta conexión e interacción con una base de datos remota a través de un API REST. La APP ahora puede realizar operaciones CRUD (Crear, Leer, Actualizar, Eliminar) mediante peticiones HTTP, garantizando la transferencia de datos entre la aplicación y la base de datos remota. Asimismo, se implementaron medidas de seguridad y validación en las solicitudes y respuestas de la API para proteger la integridad de los datos.
+
+Aplicaciones Móviles
+
+1.      **Funcionalidades completas: Se ha completado el diseño y desarrollo integrado de la aplicación, con las siguientes mejoras:**
+	
+**CRUD básico funcional: Se implementaron dos módulos:**
+
+	Productos: Permitiendo crear, leer, actualizar y eliminar productos.
+	Usuarios: Funcionalidad completa para gestionar la información de usuarios.
+
+3.	Actualización del Proyecto: Todo el proyecto ha sido actualizado en GitHub, asegurando un respaldo completo.
+
+4.	Exportación de la Aplicación: La aplicación ha sido exportada en un archivo .apk para pruebas y posterior subida a GitHub en la Carpeta APK del proyecto Frontend-Mobile.
+
+5.	Demo Final: Se ha realizado un video grupal, donde todo el equipo presenta las funcionalidades de la aplicación.
+
+Testeador de Software
+
+1.	Ejecución de Casos de Prueba: Se llevaron a cabo los casos de prueba definidos en el Sprint anterior, documentando las evidencias en una planillas: “Test Case”, “Test Ciberseguridad” y “Registro de errores”. 
+
+2.	Accesibilidad en Proyectos Móviles: Se evaluó la accesibilidad de la aplicación, asegurando el cumplimiento de los estándares requeridos, y se documentaron los resultados y las mejoras necesarias en el documento “Automatización de Accesibilidad”.
+
+
+3.	Presentación de Evidencias: Todas las evidencias de las pruebas realizadas manualmente, se presentaron en la sección Testing de la Wiki del proyecto, con documentación clara que incluye capturas de pantalla y logs.
+
+Ciberseguridad
+
+1.	Se reformularon las políticas de seguridad establecidas en el Sprint 1, asignando frecuencia de revisiones y responsables para cada política.
+
+2.	Se relacionaron los requerimientos de usuario con las políticas de seguridad, implementando prácticas recomendadas de ciberseguridad.
+
+3.	Se desarrolló el sistema de autenticación de la aplicación utilizando JWT, implementando autorización según perfiles y permisos de usuarios. La elección y fundamentación se documentaron en videos.
+
+4.	Se planificó un caso de prueba por integrante del grupo, basado en las políticas de seguridad. 
+
+Gestión de Proyecto
+
+1.	Actualización del Documento IEEE830: El documento fue actualizado para reflejar los avances técnicos y las políticas de seguridad implementadas.
+
+2.	Ceremonias del Sprint: Se registraron las ceremonias del en la wiki.
+
+3.	Actualización de Milestones y Kanban: Se actualizaron los milestones, issues y el kanban según correspondía, reflejando el avance del equipo.
+
+4.	Documentación Final: Se realizó subió toda la información a la main. Incluye un archivo apk en una carpeta dentro del proyecto Frontend-Mobile.
+
