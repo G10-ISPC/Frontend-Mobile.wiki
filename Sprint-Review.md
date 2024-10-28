@@ -74,6 +74,7 @@ Disponer la columna Testing en el Kanban, antes de Done.
 ## Sprint 2 Review
 
 -**Objetivos del Sprint 2**
+
 Consolidar la funcionalidad completa de la aplicación móvil, incluyendo el desarrollo de operaciones CRUD, la validación de pruebas de accesibilidad, y mejoras en ciberseguridad y gestión del proyecto.
 
 -**Logros del Sprint 2**
