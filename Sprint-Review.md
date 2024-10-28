@@ -1,4 +1,4 @@
-**Sprint 0 Review**
+## Sprint 0 Review
 
 -**Objetivos del Sprint 0**
 
@@ -33,7 +33,7 @@ Refinar el plan de trabajo y establecer metas claras para el siguiente sprint
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
-**Sprint 1 Review**
+## Sprint 1 Review
 
 -**Objetivos del Sprint 1:**
 
@@ -65,3 +65,33 @@ Mejorar la redacción de los Test Cases, asegurando que contengan precondiciones
 Revisar y ajustar la planificación de pruebas, estableciendo claramente quién ejecuta y quién diseña cada prueba.
 Actualizar el documento IEEE830 según las sugerencias, agregando descripciones breves a los requerimientos funcionales.
 Disponer la columna Testing en el Kanban, antes de Done.
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+## Sprint 2 Review
+
+-**Objetivos del Sprint 2**
+Consolidar la funcionalidad completa de la aplicación móvil, incluyendo el desarrollo de operaciones CRUD, la validación de pruebas de accesibilidad, y mejoras en ciberseguridad y gestión del proyecto.
+
+-**Logros del Sprint 2**
+
+Desarrollo y Funcionalidades: Se implementaron y completaron las operaciones CRUD en los módulos de Productos y Usuarios, asegurando su conexión con la base de datos remota mediante API REST. La aplicación fue exportada en formato .apk y subida al repositorio de GitHub como respaldo.
+Accesibilidad y Pruebas de Software: Se evaluó y documentó la accesibilidad, registrando resultados en la planilla “Automatización de Accesibilidad”. Además, se documentaron las pruebas realizadas en “Test Case”, “Test Ciberseguridad” y “Registro de Errores” en la Wiki, con capturas y logs.
+Ciberseguridad: Se mejoraron las políticas de seguridad y se implementaron roles y permisos a través de JWT, documentando en video la elección de esta estrategia.
+Gestión del Proyecto: El documento IEEE830 fue actualizado con descripciones técnicas, y se ajustaron milestones, issues y el Kanban.
+
+-**Pruebas y Validaciones**
+
+Las observaciones del equipo se atendieron incorporando un switch de stock para los productos, evitando la pérdida de historial. Además, se actualizaron los casos de prueba para reflejar estas modificaciones y errores detectados, incluyendo un registro detallado en la Wiki.
+
+-**Retos y Desafíos**
+
+El equipo se enfrentó a desafíos en la implementación de nuevas funcionalidades, como el switch de stock, y la adecuada documentación de las pruebas en distintos documentos.
+
+-**Acciones para el Próximo Sprint**
+
+Mejorar la claridad y detalle de los Test Cases, con foco en precondiciones y etiquetado consistente.
+Documentar todas las evidencias en una planilla centralizada para facilitar la visualización y acceso.
