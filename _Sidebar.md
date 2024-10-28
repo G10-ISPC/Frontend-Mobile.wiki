@@ -30,7 +30,7 @@
 ## CIBERSEGURIDAD
 * [Diseño de Plan de Seguridad y de Autenticación](plan-de-seguridad)
 * [Interrelación Ciberseguridad y Programación + Autenticación y Autorización basada en JWT](interrelación-ciberseguridad-y-programación)
-* [Video de Autenticación y Autorización](https://www.youtube.com/watch?v=gWGo0wQImL4)
+* [Video de Autenticación y Autorización](videos)
 * [Interrelación Ciberseguridad y Testing](interrelación-ciberseguridad-y-testing)
 * [Interrelación Ciberseguridad y Proyecto](interrelación-ciberseguridad-y-proyecto)
 
