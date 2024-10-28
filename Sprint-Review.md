@@ -80,7 +80,9 @@ Consolidar la funcionalidad completa de la aplicación móvil, incluyendo el des
 -**Logros del Sprint 2**
 
 Desarrollo y Funcionalidades: Se implementaron y completaron las operaciones CRUD en los módulos de Productos y Usuarios, asegurando su conexión con la base de datos remota mediante API REST. La aplicación fue exportada en formato .apk y subida al repositorio de GitHub como respaldo.
+
 Accesibilidad y Pruebas de Software: Se evaluó y documentó la accesibilidad, registrando resultados en la planilla “Automatización de Accesibilidad”. Además, se documentaron las pruebas realizadas en “Test Case”, “Test Ciberseguridad” y “Registro de Errores” en la Wiki, con capturas y logs.
+
 Ciberseguridad: Se mejoraron las políticas de seguridad y se implementaron roles y permisos a través de JWT, documentando en video la elección de esta estrategia.
 Gestión del Proyecto: El documento IEEE830 fue actualizado con descripciones técnicas, y se ajustaron milestones, issues y el Kanban.
 
