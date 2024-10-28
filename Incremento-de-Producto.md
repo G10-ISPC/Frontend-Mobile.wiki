@@ -43,10 +43,11 @@ En este Sprint 2, hemos continuado el desarrollo de la aplicación (APP), asegur
 
 1.      Funcionalidades completas: Se ha completado el diseño y desarrollo integrado de la aplicación, con las siguientes mejoras:
 	
-**CRUD básico funcional: Se implementaron dos módulos:**
+CRUD básico funcional: Se implementaron dos módulos:
 
-	Productos: Permitiendo crear, leer, actualizar y eliminar productos.
-	Usuarios: Funcionalidad completa para gestionar la información de usuarios.
+Productos: Permitiendo crear, leer, actualizar y eliminar productos.
+
+Usuarios: Funcionalidad completa para gestionar la información de usuarios.
 
 2.	Actualización del Proyecto: Todo el proyecto ha sido actualizado en GitHub, asegurando un respaldo completo.
 
