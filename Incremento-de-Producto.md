@@ -39,22 +39,22 @@ Por último, se actualizaron los milestones, los issues y el kanban, asegurando 
 
 En este Sprint 2, hemos continuado el desarrollo de la aplicación (APP), asegurando su correcta conexión e interacción con una base de datos remota a través de un API REST. La APP ahora puede realizar operaciones CRUD (Crear, Leer, Actualizar, Eliminar) mediante peticiones HTTP, garantizando la transferencia de datos entre la aplicación y la base de datos remota. Asimismo, se implementaron medidas de seguridad y validación en las solicitudes y respuestas de la API para proteger la integridad de los datos.
 
-Aplicaciones Móviles
+**Aplicaciones Móviles**
 
-1.      **Funcionalidades completas: Se ha completado el diseño y desarrollo integrado de la aplicación, con las siguientes mejoras:**
+1.      Funcionalidades completas: Se ha completado el diseño y desarrollo integrado de la aplicación, con las siguientes mejoras:
 	
 **CRUD básico funcional: Se implementaron dos módulos:**
 
 	Productos: Permitiendo crear, leer, actualizar y eliminar productos.
 	Usuarios: Funcionalidad completa para gestionar la información de usuarios.
 
-3.	Actualización del Proyecto: Todo el proyecto ha sido actualizado en GitHub, asegurando un respaldo completo.
+2.	Actualización del Proyecto: Todo el proyecto ha sido actualizado en GitHub, asegurando un respaldo completo.
 
-4.	Exportación de la Aplicación: La aplicación ha sido exportada en un archivo .apk para pruebas y posterior subida a GitHub en la Carpeta APK del proyecto Frontend-Mobile.
+3.	Exportación de la Aplicación: La aplicación ha sido exportada en un archivo .apk para pruebas y posterior subida a GitHub en la Carpeta APK del proyecto Frontend-Mobile.
 
-5.	Demo Final: Se ha realizado un video grupal, donde todo el equipo presenta las funcionalidades de la aplicación.
+4.	Demo Final: Se ha realizado un video grupal, donde todo el equipo presenta las funcionalidades de la aplicación.
 
-Testeador de Software
+**Testeador de Software**
 
 1.	Ejecución de Casos de Prueba: Se llevaron a cabo los casos de prueba definidos en el Sprint anterior, documentando las evidencias en una planillas: “Test Case”, “Test Ciberseguridad” y “Registro de errores”. 
 
@@ -63,7 +63,7 @@ Testeador de Software
 
 3.	Presentación de Evidencias: Todas las evidencias de las pruebas realizadas manualmente, se presentaron en la sección Testing de la Wiki del proyecto, con documentación clara que incluye capturas de pantalla y logs.
 
-Ciberseguridad
+**Ciberseguridad**
 
 1.	Se reformularon las políticas de seguridad establecidas en el Sprint 1, asignando frecuencia de revisiones y responsables para cada política.
 
@@ -73,7 +73,7 @@ Ciberseguridad
 
 4.	Se planificó un caso de prueba por integrante del grupo, basado en las políticas de seguridad. 
 
-Gestión de Proyecto
+**Gestión de Proyecto**
 
 1.	Actualización del Documento IEEE830: El documento fue actualizado para reflejar los avances técnicos y las políticas de seguridad implementadas.
 
