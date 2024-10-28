@@ -37,6 +37,7 @@
 ## TESTING
 * [Automatización de accesibilidad](Automatización-de-accesibilidad)
 * [Testing](testing)
+* [Registro de Errores](Registro-de-Errores)
 
 ## SOBRE BASE DE DATOS
 * [Data Base](data-base)
