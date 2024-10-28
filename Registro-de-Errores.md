@@ -1,3 +1,3 @@
-### Para documentar un error que surgió durante el desarrollo y las correcciones realizadas, es útil registrar el incidente en un Registro de Incidencias o Registro de Errores. Este tipo de registro permite documentar el problema, el análisis de causa, las acciones correctivas y los resultados. A continuación, adjuntamos enlace al archivo:
+### Para documentar los errores que surgieron durante el desarrollo y las correcciones realizadas, se registraron los incidente en un Registro de Incidencias o Registro de Errores. Este tipo de registro permite documentar el problema, el análisis de causa, las acciones correctivas y los resultados. A continuación, adjuntamos enlace al archivo:
 
 ## [Registro de Incidencias / Registro de Errores](https://docs.google.com/spreadsheets/d/1-nHPnuSfte45e7gdqrFXDJXHNpA4DNxO/edit?gid=363726419#gid=363726419)
