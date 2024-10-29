@@ -246,3 +246,34 @@ Planning
 ## Puntos Tratados:
 1. Se realizó el video grupal que muestra las funcionalidades principales de la aplicación.
 2. Se verifico nuevamente la planilla de test case.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Daily Stand-Up - 30 de Octubre de 2024
+
+Participantes:
+Aricoma
+Arévalo
+Cevasco
+Cos
+Cruz
+Gulle
+Juarez Manescotto
+Ponce
+
+Puntos Tratados:
+Revisión de la retrospectiva del Sprint 2 y definición de acciones de mejora.
+Actualización de tareas pendientes.
+
+Tareas para hoy:
+Modificar el modelo relacional (DER).
+Agregar lógica de pausado de producto.
+Subir reportes de accesibilidad.
+Corregir test case (verificar que no todos sean PASS sin correcciones).
+Crear video sobre ciberseguridad mostrando código.
+Subir errores del test case a GitHub.
+
+Bloqueadores:
+Ninguno reportado.
+
+Nota: Recuerden actualizar el tablero de tareas y reportar cualquier bloqueador o dificultad en la ejecución de sus tareas.
