@@ -89,7 +89,7 @@ Sprint Retrospective - Sprint 2
 
 1. Introducción (5-10 min)
 
-Objetivo: Reflexionar sobre los logros y desafíos del Sprint 2, y planificar mejoras para el próximo sprint.
+Objetivo: Reflexionar sobre los logros y desafíos del Sprint 2.
 
 Actividad: Breve introducción a la retrospectiva, recordando los objetivos y entregables del Sprint 2.
 
@@ -128,16 +128,10 @@ Actividad: Revisar las validaciones realizadas y evaluar si es necesario hacer a
 
 5. Definición de acciones de mejora (15-20 min)
 
-Objetivo: Plantear acciones concretas para resolver los desafíos del Sprint 2 y mejorar en el próximo sprint.
-Acciones acordadas para el siguiente sprint:
-Implementar un proceso de revisión de código más estricto.
-Establecer un plan de pruebas más exhaustivo.
-Asignar más recursos para la implementación de seguridad.
-
-Actividad: Asignar responsables para cada una de las acciones y establecer fechas límite.
+Objetivo: Plantear acciones concretas para resolver los desafíos del Sprint 2.
 
 6. Cierre (5 min)
 
-Objetivo: Agradecer al equipo por su participación y recordar los compromisos adquiridos para el siguiente sprint.
+Objetivo: Agradecer al equipo por su participación y recordar los compromisos adquiridos.
 
 Actividad: Hacer un rápido repaso de las acciones acordadas.
