@@ -88,42 +88,34 @@ Actividad: Hacer un rápido repaso de las acciones acordadas.
 Sprint Retrospective - Sprint 2
 
 1. Introducción (5-10 min)
-
 Objetivo: Reflexionar sobre los logros y desafíos del Sprint 2.
-
 Actividad: Breve introducción a la retrospectiva, recordando los objetivos y entregables del Sprint 2.
 
 2. Revisión de logros (10-15 min)
 
 Objetivo: Reconocer los éxitos y el trabajo realizado durante el Sprint 2.
-
 Logros destacados:
 Se han implementado funcionalidades avanzadas de la aplicación.
 El equipo ha mejorado la calidad del código mediante revisiones y refactorización.
 Se ha integrado una API externa para ampliar la funcionalidad.
-
 Actividad: Cada miembro del equipo puede destacar un aspecto positivo que contribuyó al éxito del Sprint 2.
 
 3. Identificación de áreas de mejora (15-20 min)
 
 Objetivo: Reflexionar sobre los retos y desafíos encontrados.
-
 Desafíos identificados:
 Dificultades en la implementación de seguridad y autenticación.
 Problemas con la compatibilidad entre diferentes versiones de Android.
 Retrasos en la entrega de algunas tareas.
-
 Actividad: Discusión abierta para entender por qué surgieron estos desafíos y cómo podrían haberse mitigado. Formato sugerido: Método "Stop, Start, Continue".
 
 4. Pruebas y validaciones (10-15 min)
 
 Objetivo: Validar los elementos clave definidos durante el sprint.
-
 Pruebas realizadas:
 Se han realizado pruebas de seguridad y penetración.
 Los stakeholders han validado los avances.
 Se han realizado pruebas de rendimiento.
-
 Actividad: Revisar las validaciones realizadas y evaluar si es necesario hacer algún ajuste.
 
 5. Definición de acciones de mejora (15-20 min)
@@ -133,5 +125,4 @@ Objetivo: Plantear acciones concretas para resolver los desafíos del Sprint 2.
 6. Cierre (5 min)
 
 Objetivo: Agradecer al equipo por su participación y recordar los compromisos adquiridos.
-
 Actividad: Hacer un rápido repaso de las acciones acordadas.
