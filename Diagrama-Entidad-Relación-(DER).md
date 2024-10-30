@@ -1,5 +1,5 @@
 
-![image](https://github.com/user-attachments/assets/6078e146-bff7-4dbe-9c50-3fd9a4616741)
+![graphviz](https://github.com/user-attachments/assets/d02cd0e2-730d-43b9-a3e4-93983100f254)
 
 
 Requerimientos:
