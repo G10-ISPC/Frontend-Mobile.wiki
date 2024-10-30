@@ -93,8 +93,3 @@ Las observaciones del equipo se atendieron incorporando un switch de stock para 
 -**Retos y Desafíos**
 
 El equipo se enfrentó a desafíos en la implementación de nuevas funcionalidades, como el switch de stock, y la adecuada documentación de las pruebas en distintos documentos.
-
--**Acciones para el Próximo Sprint**
-
-Mejorar la claridad y detalle de los Test Cases, con foco en precondiciones y etiquetado consistente.
-Documentar todas las evidencias en una planilla centralizada para facilitar la visualización y acceso.
