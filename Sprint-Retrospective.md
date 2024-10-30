@@ -95,14 +95,12 @@ Actividad: Breve introducción a la retrospectiva, recordando los objetivos y en
 Objetivo: Reconocer los éxitos y el trabajo realizado durante el Sprint 2.
 Logros destacados:Se han implementado funcionalidades avanzadas de la aplicación.
 El equipo ha mejorado la calidad del código mediante revisiones y refactorización.
-Se ha integrado una API externa para ampliar la funcionalidad.
 Actividad: Cada miembro del equipo puede destacar un aspecto positivo que contribuyó al éxito del Sprint 2.
 
 3. Identificación de áreas de mejora (15-20 min)
 Objetivo: Reflexionar sobre los retos y desafíos encontrados.
-Desafíos identificados:Dificultades en la implementación de seguridad y autenticación.
-Problemas con la compatibilidad entre diferentes versiones de Android.
-Retrasos en la entrega de algunas tareas.Actividad: Discusión abierta para entender por qué surgieron estos desafíos y cómo podrían haberse mitigado. Formato sugerido: Método "Stop, Start, Continue".
+Desafíos identificados: Compatibilidad entre diferentes versiones de Android.
+Oportunidades para mejorar la comunicación dentro del equipo. Optimización de procesos para aumentar la eficiencia. Formato sugerido: Método "Stop, Start, Continue".
 
 4. Pruebas y validaciones (10-15 min)
 Objetivo: Validar los elementos clave definidos durante el sprint.
