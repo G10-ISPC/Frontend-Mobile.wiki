@@ -9,4 +9,4 @@ Se encuentran varias sugerencias a mejorar.
 
 * Último testeo de Accesibilidad:
 Se realizaron correcciones y se volvió a realizar testeo en Teléfono móvil. Se seguirá testeando hasta que la aplicación sea 100% accesible.
-[Ultimo Reporte de Accesibilidad](https://drive.google.com/drive/u/0/folders/1k9FdwDqSbSDCjcmpe1IR3eJpIbZJmgu4)
+[Ultimo Reporte de Accesibilidad](https://drive.google.com/drive/u/0/folders/1E-7cnHR6Vrbvv7Aeo9Px3jZjR0w9dS7s)
