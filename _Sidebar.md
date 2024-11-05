@@ -25,7 +25,7 @@
 * [Arquitectura del Sistema](arquitectura-del-sistema)
 * [Guías de Contribución](guías-de-contribución)
 * [Mockup Figma](https://www.figma.com/design/uCmEEUZkR1uyydcwfabKlv/Ricco?node-id=0-1&node-type=canvas)
-
+* [IEEE830 RICCO BURGER APP](https://docs.google.com/document/d/19XQrSp-y-b2a1Qh6RwGAVj8oLc8A2nLK/edit)
 
 ## CIBERSEGURIDAD
 * [Diseño de Plan de Seguridad y de Autenticación](plan-de-seguridad)
